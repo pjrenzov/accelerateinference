@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.agents
+.claude
+.codex
+.DS_Store
+.env
+.env.*
+assets
+docs
+public/media
+skills-lock.json
+README.md
