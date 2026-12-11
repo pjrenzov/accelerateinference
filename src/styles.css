@@ -3289,3 +3289,15 @@ html:has(.reduced-motion) {
     transition: none !important;
   }
 }
+
+.raon-chat { max-width: 900px; padding-block: 80px; min-height: 72vh; }
+.raon-chat h1 { margin-bottom: 42px; }
+.chat-thread article { padding: 18px 0; border-top: 1px solid var(--line); }
+.chat-thread strong, .raon-chat label { font-weight: 550; }
+.chat-thread p { white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 5px; }
+.raon-chat form { margin-top: 20px; }
+.raon-chat textarea { display: block; width: 100%; font: inherit; padding: 14px; margin: 8px 0 12px; resize: vertical; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; }
+.raon-chat form button { padding: 10px 18px; margin-right: 8px; border-radius: 4px; background: var(--accent); color: var(--bg); font-weight: 600; }
+.raon-chat form button + button { background: var(--panel); color: var(--ink); }
+.raon-chat form button:disabled { opacity: .5; }
+.raon-chat [role=alert] { margin: 8px 0; color: #ffac91; }

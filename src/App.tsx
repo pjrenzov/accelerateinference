@@ -17,7 +17,10 @@ import {
 import { AdaptationArt, ModelDrawing, ProcessorArt } from "./TechnicalArt";
 import { CONTACT_HREF, PRODUCT_FAQS, VISION_CHAPTERS } from "./content";
 
-type Page = "home" | "product" | "vision";
+import Profiler from "./Profiler";
+import Chat from "./Chat";
+
+type Page = "home" | "product" | "vision" | "chat" | "profiling";
 const pathname = window.location.pathname
   .replace(/\/index\.html$/, "")
   .replace(/\/$/, "");
@@ -26,7 +29,7 @@ const page: Page =
     ? "product"
     : pathname === "/vision"
       ? "vision"
-      : "home";
+      : pathname === "/profiling" ? "profiling" : pathname === "/chat" ? "chat" : "home";
 const MotionContext = createContext(false);
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -145,6 +148,8 @@ function Navigation() {
     ["/", "Home", "home"],
     ["/product/", "Product", "product"],
     ["/vision/", "Vision", "vision"],
+    ["/chat/", "Chat", "chat"],
+    ["/profiling/", "Profiling", "profiling"],
   ];
   return (
     <header className="site-header">
@@ -255,6 +260,7 @@ function Footer({
           <a href="/">Home</a>
           <a href="/product/">Product</a>
           <a href="/vision/">Vision</a>
+          <a href="/chat/">Chat</a>
         </nav>
         <a className="footer-email" href="mailto:paras@xgaming.club">
           paras@xgaming.club
@@ -1043,7 +1049,7 @@ export default function App() {
           </a>
           <Navigation />
           <main id="main">
-            {page === "product" ? (
+            {page === "profiling" ? <Profiler /> : page === "chat" ? <Chat /> : page === "product" ? (
               <Product />
             ) : page === "vision" ? (
               <Vision />

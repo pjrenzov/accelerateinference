@@ -4,5 +4,11 @@
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "functions": {
+    "api/chat.js": {
+      "supportsCancellation": true,
+      "maxDuration": 300
+    }
+  }
 }
