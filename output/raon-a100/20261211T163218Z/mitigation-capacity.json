@@ -1,0 +1,30 @@
+{
+  "tested": {
+    "0.3125": {
+      "p95_s": [
+        0.34981833696365355,
+        0.34571295976638794
+      ],
+      "completed": [
+        48,
+        48
+      ],
+      "passed_twice": true,
+      "failed_twice": false
+    },
+    "0.5": {
+      "p95_s": [
+        0.35776463747024534,
+        0.3529046058654785
+      ],
+      "completed": [
+        48,
+        48
+      ],
+      "passed_twice": true,
+      "failed_twice": false
+    }
+  },
+  "highest_repeat_pass": 0.5,
+  "lowest_repeat_fail": null
+}

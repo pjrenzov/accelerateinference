@@ -1,0 +1,9 @@
+{
+  "original_service": "active",
+  "unit_file": "enabled",
+  "test_listener_present": false,
+  "temporary_daemon": "inactive",
+  "restoration_timer": "inactive",
+  "all_gpu_jobs_belong_to_original_service": true,
+  "authenticated_stream_check": "restoration.json"
+}

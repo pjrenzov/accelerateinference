@@ -1,0 +1,20 @@
+[
+  {
+    "index": 0,
+    "id": "rp8804e59f368de39afd844bc220aeae4f",
+    "sent": 1797024749.283363,
+    "first": 1797024764.5766199,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 100000,
+      "total_tokens": 100008,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797024764.6009228,
+    "text": "965 192 594 739 "
+  }
+]

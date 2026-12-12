@@ -1,0 +1,19 @@
+Running timer as unit: raon-context-guard-optrecover.timer
+Will run service as unit: raon-context-guard-optrecover.service
+d1a56e389f9389c6947f8cf83d23516cd56fe894f8a01ba90df459ed20ffb82b
+warm-standard-256 256 1 1 0 p95 68.415 kv 0.0 wait 0.0
+warm-standard-4096 4096 1 1 0 p95 0.379 kv 0.0 wait 0.0
+warm-standard-100000 100000 1 1 0 p95 13.91 kv 0.1 wait 0.0
+recovery-before-0 5820 2 2 0 p95 2.331 kv 0.024 wait 0.0
+recovery-before-1 5820 2 2 0 p95 0.628 kv 0.0 wait 0.0
+recovery-before-2 5820 2 2 0 p95 0.627 kv 0.0 wait 0.0
+recovery-before-3 5820 2 2 0 p95 0.625 kv 0.0 wait 0.0
+recovery-before-4 5820 2 2 0 p95 0.625 kv 0.0 wait 0.0
+random-021 98904 124 19 105 p95 58.654 kv 0.102 wait 119.0
+recovery-after-0 5820 2 2 0 p95 0.627 kv 0.0 wait 0.0
+recovery-after-1 5820 2 2 0 p95 0.702 kv 0.0 wait 0.0
+recovery-after-2 5820 2 2 0 p95 0.626 kv 0.0 wait 0.0
+recovery-after-3 5820 2 2 0 p95 0.628 kv 0.0 wait 0.0
+recovery-after-4 5820 2 2 0 p95 0.627 kv 0.0 wait 0.0
+endpoint-256-by-256 256 256 256 0 p95 4.919 kv 0.872 wait 224.0
+raon-context-stress

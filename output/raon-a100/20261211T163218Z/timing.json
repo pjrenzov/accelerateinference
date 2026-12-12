@@ -1,0 +1,8 @@
+{
+  "start_utc": "2026-12-11T16:32:18+00:00",
+  "restored_stream_verified_utc": "2026-12-11T19:11:09+00:00",
+  "report_verified_utc": "2026-12-11T19:12:48+00:00",
+  "seconds_to_restored_stream": 9531,
+  "seconds_to_report_verified": 9630,
+  "budget_seconds": 10800
+}

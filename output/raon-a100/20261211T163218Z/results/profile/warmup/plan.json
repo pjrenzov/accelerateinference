@@ -1,0 +1,62 @@
+[
+  {
+    "i": 0,
+    "offset": 0,
+    "rate": 2.0,
+    "phase": "steady",
+    "index": 2266,
+    "id": "rp3485f442c3bd5349c88c2f9de40e6e5e",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 1,
+    "offset": 0.5,
+    "rate": 2.0,
+    "phase": "steady",
+    "index": 1866,
+    "id": "rpbe808f9763ab27c9495ce1ad8e884eca",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 2,
+    "offset": 1.0,
+    "rate": 2.0,
+    "phase": "steady",
+    "index": 1507,
+    "id": "rp8bda8cf5db7d0e963c4eb244d21a7572",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 3,
+    "offset": 1.5,
+    "rate": 2.0,
+    "phase": "steady",
+    "index": 603,
+    "id": "rp2c7fb9977e6e6224efde0d50a23f37a7",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 4,
+    "offset": 2.0,
+    "rate": 2.0,
+    "phase": "steady",
+    "index": 1351,
+    "id": "rp18b6de982e76e7a9828256bcc7fad21f",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 5,
+    "offset": 2.5,
+    "rate": 2.0,
+    "phase": "steady",
+    "index": 811,
+    "id": "rpef0ee6d39aff5a36570ec3b81c0ea801",
+    "diag": false,
+    "limit": 64
+  }
+]

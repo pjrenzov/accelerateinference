@@ -1,0 +1,33 @@
+{
+  "tag": "grid-256-2",
+  "image": "baseline",
+  "context": 256,
+  "users": 2,
+  "mode": "private",
+  "output_limit": 8,
+  "deadline_s": 60,
+  "start": 1797018645.9653337,
+  "end": 1797018649.259595,
+  "completed": 2,
+  "first_seen": 2,
+  "within_1s": 1,
+  "errors": 0,
+  "timeouts": 0,
+  "p50": 1.6627228260040283,
+  "p95": 2.537315011024475,
+  "p95_e2e": 3.2941372871398924,
+  "dispatch_spread_ms": 0.45990943908691406,
+  "prompt_tokens": [
+    256
+  ],
+  "output_tokens": 16,
+  "server_prompt": 512.0,
+  "server_generated": 16.0,
+  "prefix_hits": 0.0,
+  "prefix_queries": 512.0,
+  "peak_wait": 0.0,
+  "peak_running": 2.0,
+  "peak_kv": 0.011494252873563204,
+  "preemptions": 0.0,
+  "pass": false
+}

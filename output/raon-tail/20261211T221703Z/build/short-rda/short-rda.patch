@@ -1,0 +1,383 @@
+--- a/rda_recurrent.py
++++ b/rda_recurrent.py
+@@ -164,8 +164,10 @@
+     stride_beta_token,
+     stride_out_token: tl.constexpr,
+     stride_state_token: tl.constexpr,
+     stride_indices_seq: tl.constexpr,
++    row_has_state,
++    FINAL_STATE_ONLY: tl.constexpr,
+     IS_SPEC_DECODING: tl.constexpr,
+     USE_QK_L2NORM_IN_KERNEL: tl.constexpr,
+     USE_GATE_IN_KERNEL: tl.constexpr,
+     APPLY_BETA_SIGMOID: tl.constexpr,
+@@ -211,9 +213,12 @@
+         + i_h * V * K
+         + o_v[:, None] * K
+         + o_k[None, :]
+     )
+-    b_state = tl.load(p_state, mask=m_state, other=0.0).to(tl.float32)
++    load_state = m_state
++    if FINAL_STATE_ONLY:
++        load_state = load_state & tl.load(row_has_state + i_n)
++    b_state = tl.load(p_state, mask=load_state, other=0.0).to(tl.float32)
+ 
+     p_q = q + bos * stride_qkv_token + i_h * K + o_k
+     p_k = k + bos * stride_qkv_token + i_h * K + o_k
+     p_v = v + bos * stride_qkv_token + i_h * V + o_v
+@@ -273,32 +278,35 @@
+             mask=m_v,
+             eviction_policy="evict_first",
+         )
+ 
+-        final_state_index = tl.load(state_indices + i_n * stride_indices_seq + i_t).to(
+-            tl.int64
+-        )
+-        if final_state_index > 0:
+-            p_final_state = (
+-                state
+-                + final_state_index * stride_state_token
+-                + i_h * V * K
+-                + o_v[:, None] * K
+-                + o_k[None, :]
++        if not FINAL_STATE_ONLY:
++            final_state_index = tl.load(state_indices + i_n * stride_indices_seq + i_t).to(
++                tl.int64
+             )
+-            tl.store(
+-                p_final_state,
+-                b_state.to(p_final_state.dtype.element_ty),
+-                mask=m_state,
+-            )
++            if final_state_index > 0:
++                p_final_state = (
++                    state
++                    + final_state_index * stride_state_token
++                    + i_h * V * K
++                    + o_v[:, None] * K
++                    + o_k[None, :]
++                )
++                tl.store(
++                    p_final_state,
++                    b_state.to(p_final_state.dtype.element_ty),
++                    mask=m_state,
++                )
+ 
+         p_q += stride_qkv_token
+         p_k += stride_qkv_token
+         p_v += stride_qkv_token
+         p_g += stride_g_token
+         p_beta += stride_beta_token
+         p_out += stride_out_token
+ 
++    if FINAL_STATE_ONLY:
++        tl.store(p_state, b_state.to(p_state.dtype.element_ty), mask=m_state)
+     if launch_pdl:
+         tl.extra.cuda.gdc_launch_dependents()
+ 
+ 
+@@ -333,8 +341,9 @@
+     lower_bound: float | None = None,
+     use_gate_in_kernel: bool = False,
+     use_beta_sigmoid_in_kernel: bool = False,
+     out: torch.Tensor | None = None,
++    row_has_state: torch.Tensor | None = None,
+ ) -> tuple[torch.Tensor, torch.Tensor]:
+     """Launch recurrent RDA with dense inner dimensions and row strides."""
+     B, T, H, K = q.shape
+     V = v.shape[-1]
+@@ -358,9 +367,9 @@
+     assert q.stride(1) == k.stride(1) == v.stride(1)
+     assert initial_state.stride()[1:] == (V * K, K, 1)
+     N = cu_seqlens.numel() - 1
+     if ssm_state_indices.ndim == 1:
+-        assert T == N
++        assert row_has_state is not None or T == N
+         assert num_accepted_tokens is None
+     else:
+         assert ssm_state_indices.stride(1) == 1
+     assert cu_seqlens.is_contiguous()
+@@ -414,8 +423,10 @@
+         stride_beta_token=beta.stride(1),
+         stride_out_token=out.stride(1),
+         stride_state_token=initial_state.stride(0),
+         stride_indices_seq=ssm_state_indices.stride(0),
++        row_has_state=row_has_state,
++        FINAL_STATE_ONLY=row_has_state is not None,
+         IS_SPEC_DECODING=num_accepted_tokens is not None,
+         USE_QK_L2NORM_IN_KERNEL=use_qk_l2norm_in_kernel,
+         USE_GATE_IN_KERNEL=use_gate_in_kernel,
+         APPLY_BETA_SIGMOID=use_beta_sigmoid_in_kernel,
+--- a/kda.py
++++ b/kda.py
+@@ -1832,133 +1832,157 @@
+                     _cr_g1, _cr_beta = g1_ns.clone(), beta_ns.clone()
+ 
+                 assert non_spec_state_indices_tensor is not None
+                 assert has_initial_state is not None
+-                initial_state = gather_initial_states(
+-                    recurrent_state,
+-                    non_spec_state_indices_tensor,
+-                    has_initial_state,
++                # One slot per real row. The short scan keeps the state in registers
++                # across tokens and commits the final state to that row's own slot.
++                short_scan = (
++                    not has_spec_decode
++                    and self.kda_prefill_backend == "triton"
++                    and not (self.kda_cpr or self.kda_inkernel_fla or self.kda_chunk_replay or self.kda_fla_seams)
++                    and num_actual_tokens <= 32
++                    and num_actual_tokens - (non_spec_query_start_loc.numel() - 1) <= 7
++                    and non_spec_state_indices_tensor.ndim == 1
+                 )
+-                if self.kda_cpr:
+-                    # RAON_KDA_CPR prefill: chunk state pass + segmented
+-                    # recurrent scan (see the lever block in __init__).  Slot
+-                    # bookkeeping (fp32 entry chain + open-chunk tail buffers)
+-                    # is updated inside; the returned per-sequence cache
+-                    # states ride the stock recurrent_state write below.
+-                    (
+-                        core_attn_out_non_spec,
+-                        last_recurrent_state,
+-                    ) = self._cpr_prefill(
+-                        q_ns, k_ns, v_ns, g1_ns, beta_ns,
+-                        non_spec_query_start_loc,
++                if short_scan:
++                    from .rda_recurrent import fused_recurrent_rda_fwd
++
++                    core_attn_out_non_spec, _ = fused_recurrent_rda_fwd(
++                        q=q_ns, k=k_ns, v=v_ns, g=g1_ns, beta=beta_ns,
++                        initial_state=recurrent_state,
++                        cu_seqlens=non_spec_query_start_loc,
++                        ssm_state_indices=non_spec_state_indices_tensor,
++                        row_has_state=has_initial_state,
++                        A_log=self.A_log, dt_bias=self.dt_bias,
++                        lower_bound=self.gate_lower_bound,
++                        use_gate_in_kernel=True, use_beta_sigmoid_in_kernel=True,
++                    )
++                else:
++                    initial_state = gather_initial_states(
++                        recurrent_state,
+                         non_spec_state_indices_tensor,
+                         has_initial_state,
+                     )
+-                elif self.kda_inkernel_fla:
+-                    # fla-mainline chunk_kda, IN-KERNEL trainer contract.  g1_ns
+-                    # is the RAW decay (== trainer decay_raw); beta_ns the RAW
+-                    # beta logits; v_ns already RDA-scaled above.  key_heads ==
+-                    # value_heads for RAON so no repeat_interleave is needed.
+-                    (
+-                        core_attn_out_non_spec,
+-                        last_recurrent_state,
+-                    ) = fla_inkernel_core(
+-                        q_ns, k_ns, v_ns, g1_ns, beta_ns,
+-                        self.A_log, self.dt_bias, self._inkernel_scale,
+-                        self.gate_lower_bound,
+-                        initial_state=initial_state,
+-                        # Match the trainer's UNPACKED forward: dense (None) for a
+-                        # single prefill sequence, varlen otherwise. The core is
+-                        # cu_seqlens-insensitive but this keeps the call
+-                        # byte-identical to the reference.
+-                        cu_seqlens=(
+-                            None
+-                            if int(non_spec_query_start_loc.numel()) <= 2
+-                            else non_spec_query_start_loc
+-                        ),
+-                        output_final_state=True,
+-                    )
+-                elif self.kda_prefill_backend == "flashkda":
+-                    assert self.gate_lower_bound is not None
+-                    # 0.28.0 API change: out/final_state/workspace are required
+-                    # out-params (stock kda.py:723-731 carves them from the arena).
+-                    assert self._flashkda_buffer_specs is not None
+-                    workspace_out, final_state, workspace = (
+-                        # Dedicated persistent buffers, not the workspace arena.
+-                        _flashkda_dedicated_buffers(
+-                            self._flashkda_buffer_specs, mixed_qkv.device
++                    if self.kda_cpr:
++                        # RAON_KDA_CPR prefill: chunk state pass + segmented
++                        # recurrent scan (see the lever block in __init__).  Slot
++                        # bookkeeping (fp32 entry chain + open-chunk tail buffers)
++                        # is updated inside; the returned per-sequence cache
++                        # states ride the stock recurrent_state write below.
++                        (
++                            core_attn_out_non_spec,
++                            last_recurrent_state,
++                        ) = self._cpr_prefill(
++                            q_ns, k_ns, v_ns, g1_ns, beta_ns,
++                            non_spec_query_start_loc,
++                            non_spec_state_indices_tensor,
++                            has_initial_state,
+                         )
+-                    )
+-                    # Stock writes straight into core_attn_out unless the spec
+-                    # path also needs it, in which case the output must be
+-                    # index_copy_'d back by token order (stock kda.py:729-731).
+-                    flashkda_out = (
+-                        workspace_out if has_spec_decode else core_attn_out
+-                    )[:, : q_ns.shape[1]]
+-                    (
+-                        core_attn_out_non_spec,
+-                        last_recurrent_state,
+-                    ) = _kda_vsplit.prefill(
+-                        m,  # RAON_KDA_PREFILL_VSPLIT per-step variant; else stock
+-                        stock=_flashkda_prefill,
+-                        q=q_ns,
+-                        k=k_ns,
+-                        v=v_ns,
+-                        g=g1_ns,
+-                        beta=beta_ns,
+-                        A_log=self.A_log,
+-                        dt_bias=self.dt_bias,
+-                        lower_bound=self.gate_lower_bound,
+-                        initial_state=initial_state,
+-                        cu_seqlens=non_spec_query_start_loc,
+-                        out=flashkda_out,  # 0.28.0: required out-param
+-                        # 0.28.0: required out-param, one [H, D, D] slot per
+-                        # prefill sequence (stock kda.py:747).
+-                        final_state=final_state[: initial_state.shape[0]],
+-                        workspace=workspace,  # 0.28.0: required scratch buffer
+-                    )
+-                elif self.kda_prefill_backend == "triton":
+-                    from vllm.models.kimi_k3.nvidia.ops.third_party.kda import (
+-                        chunk_kda_with_fused_gate,
+-                    )
+-
+-                    core_attn_out_non_spec, last_recurrent_state = (
+-                        chunk_kda_with_fused_gate(
++                    elif self.kda_inkernel_fla:
++                        # fla-mainline chunk_kda, IN-KERNEL trainer contract.  g1_ns
++                        # is the RAW decay (== trainer decay_raw); beta_ns the RAW
++                        # beta logits; v_ns already RDA-scaled above.  key_heads ==
++                        # value_heads for RAON so no repeat_interleave is needed.
++                        (
++                            core_attn_out_non_spec,
++                            last_recurrent_state,
++                        ) = fla_inkernel_core(
++                            q_ns, k_ns, v_ns, g1_ns, beta_ns,
++                            self.A_log, self.dt_bias, self._inkernel_scale,
++                            self.gate_lower_bound,
++                            initial_state=initial_state,
++                            # Match the trainer's UNPACKED forward: dense (None) for a
++                            # single prefill sequence, varlen otherwise. The core is
++                            # cu_seqlens-insensitive but this keeps the call
++                            # byte-identical to the reference.
++                            cu_seqlens=(
++                                None
++                                if int(non_spec_query_start_loc.numel()) <= 2
++                                else non_spec_query_start_loc
++                            ),
++                            output_final_state=True,
++                        )
++                    elif self.kda_prefill_backend == "flashkda":
++                        assert self.gate_lower_bound is not None
++                        # 0.28.0 API change: out/final_state/workspace are required
++                        # out-params (stock kda.py:723-731 carves them from the arena).
++                        assert self._flashkda_buffer_specs is not None
++                        workspace_out, final_state, workspace = (
++                            # Dedicated persistent buffers, not the workspace arena.
++                            _flashkda_dedicated_buffers(
++                                self._flashkda_buffer_specs, mixed_qkv.device
++                            )
++                        )
++                        # Stock writes straight into core_attn_out unless the spec
++                        # path also needs it, in which case the output must be
++                        # index_copy_'d back by token order (stock kda.py:729-731).
++                        flashkda_out = (
++                            workspace_out if has_spec_decode else core_attn_out
++                        )[:, : q_ns.shape[1]]
++                        (
++                            core_attn_out_non_spec,
++                            last_recurrent_state,
++                        ) = _kda_vsplit.prefill(
++                            m,  # RAON_KDA_PREFILL_VSPLIT per-step variant; else stock
++                            stock=_flashkda_prefill,
+                             q=q_ns,
+                             k=k_ns,
+                             v=v_ns,
+-                            raw_g=g1_ns,
+-                            raw_beta=beta_ns,
++                            g=g1_ns,
++                            beta=beta_ns,
+                             A_log=self.A_log,
+-                            g_bias=self.dt_bias,
++                            dt_bias=self.dt_bias,
++                            lower_bound=self.gate_lower_bound,
+                             initial_state=initial_state,
+-                            output_final_state=True,
+-                            lower_bound=self.gate_lower_bound,
+-                            use_qk_l2norm_in_kernel=True,
+                             cu_seqlens=non_spec_query_start_loc,
++                            out=flashkda_out,  # 0.28.0: required out-param
++                            # 0.28.0: required out-param, one [H, D, D] slot per
++                            # prefill sequence (stock kda.py:747).
++                            final_state=final_state[: initial_state.shape[0]],
++                            workspace=workspace,  # 0.28.0: required scratch buffer
+                         )
+-                    )
+-                else:
+-                    raise RuntimeError(
+-                        f"Unsupported RDA prefill: {self.kda_prefill_backend}"
+-                    )
+-                if self.kda_chunk_replay:
+-                    # The prefill OUTPUT above points into chunk_kda's REUSED
+-                    # triton workspace; the commit replay below launches the same
+-                    # kernel and clobbers it before it is copied into
+-                    # core_attn_out.  Move it to private storage first.
+-                    core_attn_out_non_spec = core_attn_out_non_spec.clone()
+-                    # Commit at the last 64-boundary from the PRISTINE inputs +
+-                    # buffer the open-chunk tail so decode continues
+-                    # absolute-position-0 chunking.
+-                    self._cr_prefill_commit(
+-                        _cr_q, _cr_k, _cr_v, _cr_g1, _cr_beta,
+-                        non_spec_query_start_loc,
+-                        non_spec_state_indices_tensor,
+-                        initial_state, recurrent_state, g2_ns=g2_ns,
+-                    )
+-                else:
+-                    recurrent_state[non_spec_state_indices_tensor] = last_recurrent_state
++                    elif self.kda_prefill_backend == "triton":
++                        from vllm.models.kimi_k3.nvidia.ops.third_party.kda import (
++                            chunk_kda_with_fused_gate,
++                        )
++
++                        core_attn_out_non_spec, last_recurrent_state = (
++                            chunk_kda_with_fused_gate(
++                                q=q_ns,
++                                k=k_ns,
++                                v=v_ns,
++                                raw_g=g1_ns,
++                                raw_beta=beta_ns,
++                                A_log=self.A_log,
++                                g_bias=self.dt_bias,
++                                initial_state=initial_state,
++                                output_final_state=True,
++                                lower_bound=self.gate_lower_bound,
++                                use_qk_l2norm_in_kernel=True,
++                                cu_seqlens=non_spec_query_start_loc,
++                            )
++                        )
++                    else:
++                        raise RuntimeError(
++                            f"Unsupported RDA prefill: {self.kda_prefill_backend}"
++                        )
++                    if self.kda_chunk_replay:
++                        # The prefill OUTPUT above points into chunk_kda's REUSED
++                        # triton workspace; the commit replay below launches the same
++                        # kernel and clobbers it before it is copied into
++                        # core_attn_out.  Move it to private storage first.
++                        core_attn_out_non_spec = core_attn_out_non_spec.clone()
++                        # Commit at the last 64-boundary from the PRISTINE inputs +
++                        # buffer the open-chunk tail so decode continues
++                        # absolute-position-0 chunking.
++                        self._cr_prefill_commit(
++                            _cr_q, _cr_k, _cr_v, _cr_g1, _cr_beta,
++                            non_spec_query_start_loc,
++                            non_spec_state_indices_tensor,
++                            initial_state, recurrent_state, g2_ns=g2_ns,
++                        )
++                    else:
++                        recurrent_state[non_spec_state_indices_tensor] = last_recurrent_state
+             else:
+                 # Pure non-speculative decode.
+                 assert non_spec_state_indices_tensor is not None
+                 decode_conv_indices = non_spec_state_indices_tensor[

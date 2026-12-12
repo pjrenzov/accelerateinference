@@ -1,0 +1,33 @@
+{
+  "tag": "grid-1024-2",
+  "image": "baseline",
+  "context": 1024,
+  "users": 2,
+  "mode": "private",
+  "output_limit": 8,
+  "deadline_s": 60,
+  "start": 1797018684.369141,
+  "end": 1797018685.4320188,
+  "completed": 2,
+  "first_seen": 2,
+  "within_1s": 2,
+  "errors": 0,
+  "timeouts": 0,
+  "p50": 0.34379255771636963,
+  "p95": 0.39390169382095336,
+  "p95_e2e": 1.0627670764923096,
+  "dispatch_spread_ms": 0.2703666687011719,
+  "prompt_tokens": [
+    1024
+  ],
+  "output_tokens": 16,
+  "server_prompt": 2048.0,
+  "server_generated": 16.0,
+  "prefix_hits": 0.0,
+  "prefix_queries": 2048.0,
+  "peak_wait": 0.0,
+  "peak_running": 2.0,
+  "peak_kv": 0.011494252873563204,
+  "preemptions": 0.0,
+  "pass": true
+}

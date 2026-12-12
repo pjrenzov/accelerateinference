@@ -1,0 +1,20 @@
+[
+  {
+    "index": 0,
+    "id": "rpb225f69808017a7bdce292f4791a78a7",
+    "sent": 1797027778.609779,
+    "first": 1797027778.9904702,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 4096,
+      "total_tokens": 4104,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797027779.0386488,
+    "text": "743 244 539 297<|im_end|>"
+  }
+]

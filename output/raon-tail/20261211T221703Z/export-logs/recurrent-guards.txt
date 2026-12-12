@@ -1,0 +1,2 @@
+selective [(0.0, 2432.0, True, True), (0.0, 2432.0, True, True), (0.0, 2432.0, True, True)] {}
+recurrent [(0.0, 2432.0, True, True), (0.0, 2432.0, True, True), (0.0, 2432.0, True, True)] {}

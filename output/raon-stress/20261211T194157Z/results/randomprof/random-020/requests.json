@@ -1,0 +1,92 @@
+[
+  {
+    "index": 0,
+    "id": "rpf8080ca7e466f830aaa0e17c1bae64c3",
+    "sent": 1797022056.641458,
+    "first": 1797022057.260606,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 3376,
+      "total_tokens": 3384,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022058.817053,
+    "text": "The first eight readings are:\n\n**814,"
+  },
+  {
+    "index": 1,
+    "id": "rp6ca527c3e5d0b920db0861231a3f525c",
+    "sent": 1797022056.6417794,
+    "first": 1797022057.4390738,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 4615,
+      "total_tokens": 4623,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022059.0164764,
+    "text": "The first eight readings are:\n\n481, "
+  },
+  {
+    "index": 2,
+    "id": "rp2e37f1df913c73ff68a14bb56210e072",
+    "sent": 1797022056.6421523,
+    "first": 1797022058.3163638,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 8223,
+      "total_tokens": 8231,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022059.0791996,
+    "text": "257 515 529 121 "
+  },
+  {
+    "index": 3,
+    "id": "rp71534caa674feb3b15867969b96ae8ce",
+    "sent": 1797022056.6424336,
+    "first": 1797022058.6203024,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 4017,
+      "total_tokens": 4025,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022059.0973032,
+    "text": "581 624 207 634 "
+  },
+  {
+    "index": 4,
+    "id": "rpbc92213274cd06d576a20f36e805aa37",
+    "sent": 1797022056.6426778,
+    "first": 1797022059.024822,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 7543,
+      "total_tokens": 7551,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022059.1188102,
+    "text": "667 813 762 479<|im_end|>"
+  }
+]

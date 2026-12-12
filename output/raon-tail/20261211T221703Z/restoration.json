@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-11T23:03:09Z",
+  "unit": "active",
+  "port": 8000,
+  "model": [
+    "Raon-1-mini"
+  ],
+  "slot_setting": "2",
+  "argv_sha256": "1b87cc2b815497105d20e2032016b8cdb87983936b2698c80a361f797d159d17",
+  "unit_sha256": "a847f562ed5ee44841a6562c2abf9d9edb2da01661066e4d8037c878da3e9673",
+  "stream_completed": true,
+  "visible_content": true,
+  "running_experiment_containers": 0
+}

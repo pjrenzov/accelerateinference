@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "id": "rp528f089b117d262ab2769c505e761ebb",
+    "sent": 1797021216.0557323,
+    "first": 1797021217.2571044,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 32690,
+      "total_tokens": 32698,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797021217.3605917,
+    "text": "357 647 595 450 "
+  },
+  {
+    "index": 1,
+    "id": "rp7d0fd20a4a4ff259835e2e20cb2df889",
+    "sent": 1797021216.0560157,
+    "first": 1797021217.2664373,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 20320,
+      "total_tokens": 20328,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797021217.3667948,
+    "text": "357, 647, 595,"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "id": "rpbcd38c69f4f363869877d863e42876ab",
+    "sent": 1797021291.1935186,
+    "first": 1797021291.4914594,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 3980,
+      "total_tokens": 3988,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797021291.6019368,
+    "text": "The first eight readings are:\n\n839, "
+  },
+  {
+    "index": 1,
+    "id": "rpd9efb306c5ef18ff57e044d1d542f0b3",
+    "sent": 1797021291.1937857,
+    "first": 1797021291.4936478,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 827,
+      "total_tokens": 835,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797021291.6078675,
+    "text": "The first eight readings are:\n\n**839,"
+  }
+]

@@ -1,0 +1,88 @@
+Fri Dec 11 16:33:37 UTC 2026
+/home/admin2/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12
+7.7G	runtime
+1.6G	fork
+111M	/home/admin2/.local/share/uv/python
+6.3M	/home/admin2/.cache/flashinfer
+drwxrwxr-x  8 admin2 admin2 4096 Dec  7 07:19 fork/.git
+drwxrwxr-x 38 admin2 admin2 4096 Dec  7 07:20 runtime/lib/python3.12/site-packages/vllm
+lrwxrwxrwx 1 admin2 admin2 80 Dec  7 07:18 runtime/bin/python -> /home/admin2/.local/share/uv/python/cpython-3.12-linux-x86_64-gnu/bin/python3.12
+lrwxrwxrwx 1 admin2 admin2  6 Dec  7 07:18 runtime/bin/python3 -> python
+lrwxrwxrwx 1 admin2 admin2  6 Dec  7 07:18 runtime/bin/python3.12 -> python
+home = /home/admin2/.local/share/uv/python/cpython-3.12-linux-x86_64-gnu/bin
+implementation = CPython
+uv = 0.13.13
+version_info = 3.12
+include-system-site-packages = false
+7dcdc8a35f1d76a03fa74af6c022ff6be0ef3bf0
+.buildkite
+.clang-format
+.claude
+.coveragerc
+.dockerignore
+.gemini
+.git
+.git-blame-ignore-revs
+.github
+.gitignore
+.markdownlint.yaml
+.pre-commit-config.yaml
+.readthedocs.yaml
+.shellcheckrc
+AGENTS.md
+CLAUDE.md
+CMakeLists.txt
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+DCO
+manifest.json ['_id', 'id', 'private', 'pipeline_tag', 'library_name', 'tags', 'downloads', 'likes', 'modelId', 'author'] {'sha': '0e4f53b9a81dd0fac2da1cf0967a8a960b9f7e25', 'modelId': 'KRAFTON/Raon-1-mini', 'id': 'KRAFTON/Raon-1-mini'}
+nvfp4-manifest.json ['_id', 'id', 'private', 'pipeline_tag', 'tags', 'downloads', 'likes', 'modelId', 'author', 'sha'] {'sha': '8ccc6b00cca31b79384eef106cc6e53b5d693b11', 'modelId': 'KRAFTON/Raon-1-mini-nvfp4', 'id': 'KRAFTON/Raon-1-mini-nvfp4'}
+fork-tree.json ['sha', 'url', 'tree', 'truncated'] {'sha': '7dcdc8a35f1d76a03fa74af6c022ff6be0ef3bf0'}
+env names ['VLLM_API_KEY']
+/home/admin2/raon-vllm/runtime/lib/python3.12/site-packages/vllm
+/home/admin2/raon-vllm/runtime/lib/python3.12/site-packages/vllm-0.1.dev1+g7dcdc8a35.precompiled.dist-info
+runtime/lib/python3.12/site-packages/vllm/entrypoints/openai/chat_completion/serving.pre-profile
+runtime/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.pre-profile
+runtime/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.pre-profile
+runtime/lib/python3.12/site-packages/vllm/v1/core/sched/output.pre-profile
+runtime/lib/python3.12/site-packages/vllm/v1/core/sched/scheduler.pre-profile
+docker.io:
+  Installed: (none)
+  Candidate: 29.1.3-0ubuntu3~22.04.2
+  Version table:
+     29.1.3-0ubuntu3~22.04.2 500
+        500 http://asia-northeast3.gce.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages
+        500 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages
+     20.10.12-0ubuntu4 500
+        500 http://asia-northeast3.gce.archive.ubuntu.com/ubuntu jammy/universe amd64 Packages
+containerd:
+  Installed: (none)
+  Candidate: 2.2.1-0ubuntu1~22.04.2
+  Version table:
+     2.2.1-0ubuntu1~22.04.2 500
+        500 http://asia-northeast3.gce.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+     1.5.9-0ubuntu3 500
+        500 http://asia-northeast3.gce.archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+runc:
+  Installed: (none)
+  Candidate: 1.3.4-0ubuntu1~22.04.1
+  Version table:
+     1.3.4-0ubuntu1~22.04.1 500
+        500 http://asia-northeast3.gce.archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+     1.3.3-0ubuntu1~22.04.3 500
+        500 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+     1.1.0-0ubuntu1 500
+        500 http://asia-northeast3.gce.archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+lrwxrwxrwx  1 root root   21 Nov 25 03:39 /usr/local/cuda -> /usr/local/cuda-12.9/
+drwxr-xr-x 17 root root 4096 Nov 25 03:41 /usr/local/cuda-12.9
+8.0G	/home/admin2/.cache/uv
+6.3M	/home/admin2/.cache/flashinfer
+1.2M	/home/admin2/.cache/vllm
+0	/home/admin2/.cache/motd.legal-displayed
+/usr/bin/python3.10
+/var/run/cdi:
+total 16
+drwxr-xr-x  2 root root    60 Dec 11 16:25 .
+drwxr-xr-x 28 root root   860 Dec 11 16:33 ..
+-rw-r--r--  1 root root 13123 Dec 11 16:25 nvidia.yaml

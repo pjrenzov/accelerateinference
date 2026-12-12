@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "id": "rp985b419f8e82898df6869a410ac006eb",
+    "sent": 1797020682.4813135,
+    "first": 1797020685.1488159,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 12940,
+      "total_tokens": 12948,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797020685.4660833,
+    "text": "730 243 252 191 "
+  },
+  {
+    "index": 1,
+    "id": "rp31879c68f716cc20fcd5557371cf358a",
+    "sent": 1797020682.4815533,
+    "first": 1797020685.3783798,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 7080,
+      "total_tokens": 7088,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797020685.4799113,
+    "text": "12345678<|im_end|><|im_end|>\n readings:"
+  }
+]

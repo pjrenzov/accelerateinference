@@ -1,0 +1,33 @@
+{
+  "tag": "quality-cache-2",
+  "image": "finalplain",
+  "context": 3500,
+  "users": 1,
+  "mode": "private",
+  "output_limit": 32,
+  "deadline_s": 75,
+  "start": 1797030066.8580418,
+  "end": 1797030067.2316122,
+  "completed": 1,
+  "first_seen": 1,
+  "within_1s": 1,
+  "errors": 0,
+  "timeouts": 0,
+  "p50": 0.1539902687072754,
+  "p95": 0.1539902687072754,
+  "p95_e2e": 0.37346529960632324,
+  "dispatch_spread_ms": 0.030279159545898438,
+  "prompt_tokens": [
+    3500
+  ],
+  "output_tokens": 32,
+  "server_prompt": 3500.0,
+  "server_generated": 32.0,
+  "prefix_hits": 2432.0,
+  "prefix_queries": 3500.0,
+  "peak_wait": 0.0,
+  "peak_running": 0.0,
+  "peak_kv": 0.0,
+  "preemptions": 0.0,
+  "pass": true
+}

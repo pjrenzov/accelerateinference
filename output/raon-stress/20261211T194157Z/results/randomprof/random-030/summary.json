@@ -1,0 +1,33 @@
+{
+  "tag": "random-030",
+  "image": "randomprof",
+  "context": 1346,
+  "users": 1,
+  "mode": "private",
+  "output_limit": 8,
+  "deadline_s": 90,
+  "start": 1797022243.1116803,
+  "end": 1797022243.3111799,
+  "completed": 1,
+  "first_seen": 1,
+  "within_1s": 1,
+  "errors": 0,
+  "timeouts": 0,
+  "p50": 0.1506345272064209,
+  "p95": 0.1506345272064209,
+  "p95_e2e": 0.19938087463378906,
+  "dispatch_spread_ms": 0.04506111145019531,
+  "prompt_tokens": [
+    1346
+  ],
+  "output_tokens": 8,
+  "server_prompt": 1346.0,
+  "server_generated": 8.0,
+  "prefix_hits": 0.0,
+  "prefix_queries": 1346.0,
+  "peak_wait": 0.0,
+  "peak_running": 0.0,
+  "peak_kv": 0.0,
+  "preemptions": 0.0,
+  "pass": true
+}

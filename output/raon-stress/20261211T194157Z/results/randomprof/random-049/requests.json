@@ -1,0 +1,92 @@
+[
+  {
+    "index": 0,
+    "id": "rp04c6938e0ec6877cb017d8bf0f54f04a",
+    "sent": 1797022545.0569298,
+    "first": 1797022545.4696262,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 1586,
+      "total_tokens": 1594,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022546.5089674,
+    "text": "The first eight readings are:\n\n**971,"
+  },
+  {
+    "index": 1,
+    "id": "rpc9edf537984422c71f72402b41e1c646",
+    "sent": 1797022545.0571675,
+    "first": 1797022545.913447,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 3171,
+      "total_tokens": 3179,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022546.5481718,
+    "text": "354 517 819 254 "
+  },
+  {
+    "index": 2,
+    "id": "rpcbf6e31bc370d7d06c4d709fb1121fd0",
+    "sent": 1797022545.0574095,
+    "first": 1797022546.1684074,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 3269,
+      "total_tokens": 3277,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022546.5674565,
+    "text": "The first eight readings are:\n\n**942,"
+  },
+  {
+    "index": 3,
+    "id": "rp416ac32636139c1a7afa25a2c898397d",
+    "sent": 1797022545.0575747,
+    "first": 1797022546.4651067,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 4071,
+      "total_tokens": 4079,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022546.5856943,
+    "text": "314 166 909 337 "
+  },
+  {
+    "index": 4,
+    "id": "rp220d7ae7c22396d5964e3f0f9511c37f",
+    "sent": 1797022545.0577414,
+    "first": 1797022546.4689562,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 2671,
+      "total_tokens": 2679,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022546.5915148,
+    "text": "The first eight readings are:\n\n693, "
+  }
+]

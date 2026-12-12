@@ -1,0 +1,73 @@
+Running timer as unit: raon-context-guard-edgebase.timer
+Will run service as unit: raon-context-guard-edgebase.service
+eeda170bb644cde64ff88f90915af919f391052c06346e106a2999ada535abd2
+warm-standard-256 256 1 1 0 p95 68.231 kv 0.0 wait 0.0
+warm-standard-4096 4096 1 1 0 p95 0.381 kv 0.0 wait 0.0
+warm-standard-100000 100000 1 1 0 p95 15.293 kv 0.075 wait 0.0
+edge-warm-2428-0 2428 8 8 0 p95 3.852 kv 0.024 wait 4.0
+edge-warm-2436-0 2436 8 8 0 p95 1.084 kv 0.048 wait 0.0
+edge-warm-2428-1 2428 8 8 0 p95 0.938 kv 0.048 wait 0.0
+edge-warm-2436-1 2436 8 8 0 p95 1.078 kv 0.048 wait 0.0
+edge-8-2432--4-0 2428 8 8 0 p95 0.938 kv 0.048 wait 0.0
+edge-8-2432-+4-0 2436 8 8 0 p95 1.078 kv 0.048 wait 0.0
+edge-8-2432-+4-1 2436 8 8 0 p95 1.078 kv 0.048 wait 0.0
+edge-8-2432--4-1 2428 8 8 0 p95 0.939 kv 0.048 wait 0.0
+edge-8-2432--4-2 2428 8 8 0 p95 0.938 kv 0.048 wait 0.0
+edge-8-2432-+4-2 2436 8 8 0 p95 1.078 kv 0.048 wait 0.0
+edge-8-2432-+4-3 2436 8 8 0 p95 1.085 kv 0.048 wait 0.0
+edge-8-2432--4-3 2428 8 8 0 p95 0.936 kv 0.048 wait 0.0
+edge-8-2432--4-4 2428 8 8 0 p95 0.939 kv 0.048 wait 0.0
+edge-8-2432-+4-4 2436 8 8 0 p95 1.099 kv 0.048 wait 0.0
+edge-8-2461--4-0 2457 8 8 0 p95 1.082 kv 0.048 wait 0.0
+edge-8-2461-+4-0 2465 8 8 0 p95 1.086 kv 0.048 wait 0.0
+edge-8-2461-+4-1 2465 8 8 0 p95 1.078 kv 0.048 wait 0.0
+edge-8-2461--4-1 2457 8 8 0 p95 1.079 kv 0.048 wait 0.0
+edge-8-2461--4-2 2457 8 8 0 p95 1.078 kv 0.048 wait 0.0
+edge-8-2461-+4-2 2465 8 8 0 p95 1.08 kv 0.048 wait 0.0
+edge-8-2461-+4-3 2465 8 8 0 p95 1.084 kv 0.048 wait 0.0
+edge-8-2461--4-3 2457 8 8 0 p95 1.081 kv 0.048 wait 0.0
+edge-8-2461--4-4 2457 8 8 0 p95 1.097 kv 0.048 wait 0.0
+edge-8-2461-+4-4 2465 8 8 0 p95 1.083 kv 0.048 wait 0.0
+edge-10-2442--4-0 2438 10 10 0 p95 1.314 kv 0.048 wait 2.0
+edge-10-2442-+4-0 2446 10 10 0 p95 1.308 kv 0.048 wait 2.0
+edge-10-2442-+4-1 2446 10 10 0 p95 1.308 kv 0.048 wait 2.0
+edge-10-2442--4-1 2438 10 10 0 p95 1.309 kv 0.048 wait 2.0
+edge-10-2442--4-2 2438 10 10 0 p95 1.312 kv 0.048 wait 2.0
+edge-10-2442-+4-2 2446 10 10 0 p95 1.307 kv 0.048 wait 2.0
+edge-10-2442-+4-3 2446 10 10 0 p95 1.303 kv 0.048 wait 2.0
+edge-10-2442--4-3 2438 10 10 0 p95 1.306 kv 0.048 wait 2.0
+edge-10-2442--4-4 2438 10 10 0 p95 1.307 kv 0.048 wait 2.0
+edge-10-2442-+4-4 2446 10 10 0 p95 1.308 kv 0.048 wait 2.0
+recovery-before-0 5820 2 2 0 p95 1.961 kv 0.021 wait 0.0
+recovery-before-1 5820 2 2 0 p95 0.741 kv 0.0 wait 0.0
+recovery-before-2 5820 2 2 0 p95 0.742 kv 0.0 wait 0.0
+recovery-before-3 5820 2 2 0 p95 0.74 kv 0.0 wait 0.0
+recovery-before-4 5820 2 2 0 p95 0.741 kv 0.0 wait 0.0
+random-021 98904 124 16 108 p95 51.882 kv 0.078 wait 120.0
+recovery-after-0 5820 2 2 0 p95 0.747 kv 0.0 wait 0.0
+recovery-after-1 5820 2 2 0 p95 0.743 kv 0.0 wait 0.0
+recovery-after-2 5820 2 2 0 p95 0.75 kv 0.0 wait 0.0
+recovery-after-3 5820 2 2 0 p95 0.744 kv 0.0 wait 0.0
+recovery-after-4 5820 2 2 0 p95 0.746 kv 0.0 wait 0.0
+endpoint-256-by-256 256 256 256 0 p95 5.876 kv 0.716 wait 224.0
+kernel-capture 1728 10 10 0 p95 1.845 kv 0.06 wait 2.0
+cliff-trace--4-paired 2428 8 8 0 p95 1.664 kv 0.048 wait 2.0
+cliff-trace-+4-paired 2436 8 8 0 p95 2.303 kv 0.048 wait 2.0
+4063 4057 299.2 {'Marlin dense': 112.6, 'Marlin MoE': 79.0, 'Other kernels': 55.5, 'Recurrent attention': 23.1}
+8 0 22.5 {'Other GEMM': 10.4, 'Other kernels': 5.2, 'Marlin dense': 3.3, 'Marlin MoE': 2.6}
+8 0 22.6 {'Other GEMM': 10.4, 'Other kernels': 5.2, 'Marlin dense': 3.3, 'Marlin MoE': 2.7}
+8 0 22.7 {'Other GEMM': 10.4, 'Other kernels': 5.2, 'Marlin dense': 3.4, 'Marlin MoE': 2.7}
+8 0 22.6 {'Other GEMM': 10.4, 'Other kernels': 5.2, 'Marlin dense': 3.3, 'Marlin MoE': 2.6}
+7 0 23.7 {'Other GEMM': 10.4, 'Other kernels': 6.4, 'Marlin dense': 3.3, 'Marlin MoE': 2.7}
+4 0 20.4 {'Other GEMM': 10.0, 'Other kernels': 4.3, 'Marlin dense': 3.3, 'Marlin MoE': 1.9}
+2 0 19.1 {'Other GEMM': 10.0, 'Other kernels': 3.7, 'Marlin dense': 3.4, 'Marlin MoE': 1.3}
+4067 4061 300.0 {'Marlin dense': 113.6, 'Marlin MoE': 79.2, 'Other kernels': 55.2, 'Recurrent attention': 23.1}
+11 4 32.8 {'Other GEMM': 12.1, 'Other kernels': 10.8, 'Marlin MoE': 3.5, 'Marlin dense': 3.2}
+8 0 22.5 {'Other GEMM': 10.4, 'Other kernels': 5.2, 'Marlin dense': 3.4, 'Marlin MoE': 2.5}
+8 0 22.6 {'Other GEMM': 10.4, 'Other kernels': 5.2, 'Marlin dense': 3.3, 'Marlin MoE': 2.6}
+8 0 22.8 {'Other GEMM': 10.4, 'Other kernels': 5.2, 'Marlin dense': 3.4, 'Marlin MoE': 2.7}
+7 0 22.5 {'Other GEMM': 10.4, 'Other kernels': 5.0, 'Marlin dense': 3.4, 'Marlin MoE': 2.7}
+4 0 20.2 {'Other GEMM': 10.0, 'Other kernels': 4.3, 'Marlin dense': 3.3, 'Marlin MoE': 1.8}
+2 0 23.3 {'Other GEMM': 12.3, 'Other kernels': 4.7, 'Marlin dense': 3.9, 'Marlin MoE': 1.6}
+1 0 10.3 {'Marlin dense': 3.8, 'Other kernels': 3.7, 'Marlin MoE': 1.3, 'Other GEMM': 0.7}
+raon-context-stress

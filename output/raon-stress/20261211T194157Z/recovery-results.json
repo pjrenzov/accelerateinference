@@ -1,0 +1,64 @@
+{
+  "edgebase": {
+    "before": [
+      1.9612221837043762,
+      0.7407812118530274,
+      0.7421309351921082,
+      0.7404568552970886,
+      0.7414736270904541
+    ],
+    "median_warm_before_s": 0.7414736270904541,
+    "overload_n": 124,
+    "overload_completed": 16,
+    "overload_timeouts": 108,
+    "peak_queue": 120.0,
+    "preemptions": 0.0,
+    "after": [
+      0.747087824344635,
+      0.7434675693511963,
+      0.7497254252433777,
+      0.7436676025390625,
+      0.7457069396972656
+    ],
+    "first_sustained_probe_index": 0,
+    "first_sustained_probe_sent_after_overload_s": 1.6853721141815186,
+    "three_passes_observed_after_overload_s": 6.8430495262146,
+    "endpoint": {
+      "n": 256,
+      "completed": 256,
+      "p95": 5.876039922237396,
+      "queue": 224.0
+    }
+  },
+  "optrecover": {
+    "before": [
+      2.331346309185028,
+      0.6277249574661254,
+      0.6266382694244385,
+      0.6253798246383667,
+      0.6249913692474365
+    ],
+    "median_warm_before_s": 0.6253798246383667,
+    "overload_n": 124,
+    "overload_completed": 19,
+    "overload_timeouts": 105,
+    "peak_queue": 119.0,
+    "preemptions": 0.0,
+    "after": [
+      0.6272840619087219,
+      0.7016156315803528,
+      0.6263346433639526,
+      0.6284119009971618,
+      0.627042019367218
+    ],
+    "first_sustained_probe_index": 0,
+    "first_sustained_probe_sent_after_overload_s": 1.6822493076324463,
+    "three_passes_observed_after_overload_s": 6.396755218505859,
+    "endpoint": {
+      "n": 256,
+      "completed": 256,
+      "p95": 4.918543815612793,
+      "queue": 224.0
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "index": 0,
+    "id": "rpc09e9756ad2484649f2f0c02f6a5530b",
+    "sent": 1797021061.1872404,
+    "first": 1797021061.3362637,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 1346,
+      "total_tokens": 1354,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797021061.3846118,
+    "text": "The first eight readings are:\n\n**562,"
+  }
+]

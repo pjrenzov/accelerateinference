@@ -1,0 +1,33 @@
+{
+  "tag": "warm-standard-100000",
+  "image": "optbare",
+  "context": 100000,
+  "users": 1,
+  "mode": "private",
+  "output_limit": 8,
+  "deadline_s": 600,
+  "start": 1797024112.4043071,
+  "end": 1797024126.2644193,
+  "completed": 1,
+  "first_seen": 1,
+  "within_1s": 0,
+  "errors": 0,
+  "timeouts": 0,
+  "p50": 13.835131406784058,
+  "p95": 13.835131406784058,
+  "p95_e2e": 13.859987497329712,
+  "dispatch_spread_ms": 0.029087066650390625,
+  "prompt_tokens": [
+    100000
+  ],
+  "output_tokens": 8,
+  "server_prompt": 100000.0,
+  "server_generated": 8.0,
+  "prefix_hits": 0.0,
+  "prefix_queries": 100000.0,
+  "peak_wait": 0.0,
+  "peak_running": 1.0,
+  "peak_kv": 0.09999999999999998,
+  "preemptions": 0.0,
+  "pass": false
+}

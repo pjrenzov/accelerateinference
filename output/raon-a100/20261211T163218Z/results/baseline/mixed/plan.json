@@ -1,0 +1,402 @@
+[
+  {
+    "i": 0,
+    "offset": 0,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 429,
+    "id": "rpc639c2e9f466e0206adbb44eb1a82a66",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 1,
+    "offset": 3.5555555555555554,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1864,
+    "id": "rp4ceea1441531993a5c2cdc566a5d4db0",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 2,
+    "offset": 7.111111111111111,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2529,
+    "id": "rp7d02ecb9d750f83aa5d01b546b338e5f",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 3,
+    "offset": 10.666666666666666,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1579,
+    "id": "rp506cb75aab7c9b2812b84a05027c56c7",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 4,
+    "offset": 14.222222222222221,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1126,
+    "id": "rp25ce288dd546979086d8e419241fa3ad",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 5,
+    "offset": 17.77777777777778,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1309,
+    "id": "rpf615f07c5111cc850f4a0238f3cd6bc5",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 6,
+    "offset": 21.333333333333336,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 646,
+    "id": "rpa03ef0eea51d18d307c8c2354abb1bb7",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 7,
+    "offset": 24.888888888888893,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2354,
+    "id": "rp52982c4764ea54c23fd855b14d42151d",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 8,
+    "offset": 28.44444444444445,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1906,
+    "id": "rp02d9e544bd7e5b89346ecf950813762c",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 9,
+    "offset": 32.00000000000001,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1152,
+    "id": "rp7ebc427608bdaca17cf13bf3b566d9c5",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 10,
+    "offset": 35.555555555555564,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2151,
+    "id": "rped133a4b4827a2f054f16f076bb5fba5",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 11,
+    "offset": 39.11111111111112,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1444,
+    "id": "rp8e8bfb210f30bd63b05543d13008454e",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 12,
+    "offset": 42.66666666666668,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2446,
+    "id": "rp5d015d6c4efc9922a7ddb935ac0b541c",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 13,
+    "offset": 46.222222222222236,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1799,
+    "id": "rp918bd3f0479a6f7dee85f592b8f7cae8",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 14,
+    "offset": 49.77777777777779,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1469,
+    "id": "rp6e1183b3feba93a34a70a4513750dd95",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 15,
+    "offset": 53.33333333333335,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 936,
+    "id": "rp479898c47166fb3874ee82a7bf12902f",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 16,
+    "offset": 56.88888888888891,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 633,
+    "id": "rpfeb177aa8f0db483b431676ad55a7180",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 17,
+    "offset": 60.444444444444464,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2547,
+    "id": "rpe0f37c4bca2996ae397c1771efb3e710",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 18,
+    "offset": 64.00000000000001,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 985,
+    "id": "rp87a4db9f7da979fafe507e8e3852c60c",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 19,
+    "offset": 67.55555555555557,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 31,
+    "id": "rpa144a21c8e97e11d1d44dc2c63e0fcd9",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 20,
+    "offset": 71.11111111111113,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1390,
+    "id": "rp09378ccd1a245c44c89c51e571b7529a",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 21,
+    "offset": 74.66666666666669,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1801,
+    "id": "rp7a67218989743571c79bbb8f1310fc53",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 22,
+    "offset": 78.22222222222224,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2410,
+    "id": "rp9002f81faf34fcc1fb328a3ffbdaa596",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 23,
+    "offset": 81.7777777777778,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 162,
+    "id": "rp758ab683aec28f4a6029cdebeb9a098c",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 24,
+    "offset": 85.33333333333336,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1877,
+    "id": "rpf5c0d682627eb177d7c9ab6e2a147b92",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 25,
+    "offset": 88.88888888888891,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 558,
+    "id": "rp18f0e0287f135b70c6bc5eb19912ef13",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 26,
+    "offset": 92.44444444444447,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2131,
+    "id": "rp771e62eb750d0fa856a92cf24a753f3c",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 27,
+    "offset": 96.00000000000003,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2307,
+    "id": "rpb2e67971b8dab061e461cd375ba68b75",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 28,
+    "offset": 99.55555555555559,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1675,
+    "id": "rp07eb5baba2ebeeecc947c543d6f5bc80",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 29,
+    "offset": 103.11111111111114,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1788,
+    "id": "rp0b1c0b1888c62d1c8dfd2d45f9a50fd0",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 30,
+    "offset": 106.6666666666667,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1229,
+    "id": "rp23401517ede034bb0d270dadcbe6429f",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 31,
+    "offset": 110.22222222222226,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 341,
+    "id": "rp410808cf92b00436437fe554601916e7",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 32,
+    "offset": 113.77777777777781,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2370,
+    "id": "rpa6e68eba352ed5622f7a896f0aa66cf1",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 33,
+    "offset": 117.33333333333337,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 990,
+    "id": "rpc31e38d82df59939605fa8678089c658",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 34,
+    "offset": 120.88888888888893,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 516,
+    "id": "rpfdcf981e6b7058f1b6cb81c27a921724",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 35,
+    "offset": 124.44444444444449,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1238,
+    "id": "rp35165e30fcd07a076037c45bfda20956",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 36,
+    "offset": 128.00000000000003,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1018,
+    "id": "rpbdc1f239f4cf6fa0fdea801e0f887c7b",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 37,
+    "offset": 131.55555555555557,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 2319,
+    "id": "rp41568dd9e09e6ae5a9bba798977588cb",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 38,
+    "offset": 135.11111111111111,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 1573,
+    "id": "rpf115d249ee0a8f7e0bce311917abf54c",
+    "diag": false,
+    "limit": 64
+  },
+  {
+    "i": 39,
+    "offset": 138.66666666666666,
+    "rate": 0.28125,
+    "phase": "steady",
+    "index": 465,
+    "id": "rp5ce3e4147223c543f6b74e1f6c10007d",
+    "diag": false,
+    "limit": 64
+  }
+]

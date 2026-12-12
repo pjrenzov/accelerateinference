@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "id": "rp1e655f4f406dc329bdb9b98fee1238df",
+    "sent": 1797020732.7674108,
+    "first": 1797020733.5921085,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 5978,
+      "total_tokens": 5986,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797020733.86981,
+    "text": "The first eight readings are:\n\n190, "
+  },
+  {
+    "index": 1,
+    "id": "rpe77a84787111a5570a62d3bac5d2041c",
+    "sent": 1797020732.767655,
+    "first": 1797020733.781358,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 4979,
+      "total_tokens": 4987,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797020733.883211,
+    "text": "398 487 603 217 "
+  }
+]

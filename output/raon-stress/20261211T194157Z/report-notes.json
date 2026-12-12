@@ -1,0 +1,35 @@
+{
+  "screen_text": "In the 50 matched bursts, standard vLLM completed 1,047 of 1,839 requests and timed out 792. The profiler completed 1,050. Both passed 16 bursts. The baseline queue peaked at 237, KV use at 28.7%, and preemptions at zero.",
+  "deployment_text": "The baseline used continuous batching, prefix and KV caching, chunked prefill, asynchronous scheduling and CUDA graphs. Random draws covered 1-248 users and 264-99,915 input tokens. Separate warm-ups exercised the 256- and 100,000-token endpoints. A separate 256-user endpoint control sent 256-token prompts and completed 256/256 on the standard profiler image.",
+  "incident_intro": "One burst of ten users supplied 13,556 private prompt tokens. A follow-up held seven users' inputs fixed and varied the last prompt across the fork's 2,432-token cache block.",
+  "incident_sections": [
+    [
+      "Eight input tokens triggered another forward",
+      "At eight users, the plain baseline's pooled p95 rose from 0.940 s at 2,428 tokens to 1.080 s at 2,436. The last prompt ran as 2,432 + 4 tokens on the high side. Its extra shared forward took 138 ms in the representative clean profiler replay. Both sides had zero prefix hits."
+    ],
+    [
+      "Large prefill batches spent 37% of kernel time in dense Marlin",
+      "The marked ten-user prefill traced 2,978 prompt tokens plus eight decode tokens. Dense Marlin took 84.8 of 227.1 ms of summed kernel time. The patch used BF16 GEMM for large dense batches. Dense Marlin fell to 3.3 ms, other GEMMs rose from 6.8 to 50.4 ms, and the total fell to 183.3 ms. Deep tracing was excluded from SLA timing."
+    ]
+  ],
+  "display_arms": {
+    "plaincheck": "Standard vLLM",
+    "randomprof": "Standard + profiler",
+    "optcheck": "Patched + profiler",
+    "optbare": "Patched vLLM"
+  },
+  "closing_sections": [
+    [
+      "Recovery and capacity",
+      "The patched plain server met the target in 5/5 high-side cliff bursts, pooled p95 0.913 s. In the nested random mix, the last passing / first failing user counts moved from 8 / 9 to 10 / 11. Each count was tested five times."
+    ],
+    [
+      "After the 124-user overload",
+      "The patched plain server completed 19/124 before deadline. Its first light probe took 1.925 s. In the prewarmed profiler repeat, the first light probe took 0.627 s and three passing probes finished within 6.4 s of the final overload response."
+    ],
+    [
+      "Answer quality and memory",
+      "All four arms returned all eight correct readings on 40/40 quality prompts. The BF16 weights used 3.20 GiB. Reported KV capacity changed from 1,399,706 to 1,024,225 tokens. The original service passed an authenticated streaming check after restoration. The patched plain server reproduced 25/40 full response strings exactly."
+    ]
+  ]
+}

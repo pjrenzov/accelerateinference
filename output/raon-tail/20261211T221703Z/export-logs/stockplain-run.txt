@@ -1,0 +1,67 @@
+sha256:6531def238ce9cb5c47dd4eb59efe5597d82f2bb39218bc3b00bd5500ea6df6a [raon-exp-base:20261211]
+sha256:0d2697995c9ad5436b4f0bb73d4063397e1f2094faf8e059dc2704266c87f9c1 [raon-exp-prof:20261211]
+Running timer as unit: raon-tail-guard-stockplain.timer
+Will run service as unit: raon-tail-guard-stockplain.service
+81eae8c7958624ed597c3ac196d695fd1c24d0dc7f4dcd553de4c51fb62f0c70
+warm-standard-256 256 1 1 0 p95 67.66 kv 0.0 wait 0.0
+warm-standard-4096 4096 1 1 0 p95 0.39 kv 0.0 wait 0.0
+warm-standard-100000 100000 1 1 0 p95 15.295 kv 0.075 wait 0.0
+edge-warm-2428 2428 8 8 0 p95 3.818 kv 0.024 wait 4.0
+edge-warm-2436 2436 8 8 0 p95 1.073 kv 0.048 wait 0.0
+edge-8-2432--4-0 2428 8 8 0 p95 0.936 kv 0.048 wait 0.0
+edge-8-2432-+4-0 2436 8 8 0 p95 1.073 kv 0.048 wait 0.0
+edge-8-2432-+4-1 2436 8 8 0 p95 1.075 kv 0.048 wait 0.0
+edge-8-2432--4-1 2428 8 8 0 p95 0.931 kv 0.048 wait 0.0
+edge-8-2432--4-2 2428 8 8 0 p95 0.934 kv 0.048 wait 0.0
+edge-8-2432-+4-2 2436 8 8 0 p95 1.071 kv 0.048 wait 0.0
+edge-8-2432-+4-3 2436 8 8 0 p95 1.07 kv 0.048 wait 0.0
+edge-8-2432--4-3 2428 8 8 0 p95 0.934 kv 0.048 wait 0.0
+edge-8-2432--4-4 2428 8 8 0 p95 0.936 kv 0.048 wait 0.0
+edge-8-2432-+4-4 2436 8 8 0 p95 1.091 kv 0.048 wait 0.0
+edge-8-2432-+4-5 2436 8 8 0 p95 1.079 kv 0.048 wait 0.0
+edge-8-2432--4-5 2428 8 8 0 p95 0.934 kv 0.048 wait 0.0
+edge-8-2432--4-6 2428 8 8 0 p95 0.933 kv 0.048 wait 0.0
+edge-8-2432-+4-6 2436 8 8 0 p95 1.067 kv 0.048 wait 0.0
+edge-8-2432-+4-7 2436 8 8 0 p95 1.073 kv 0.048 wait 0.0
+edge-8-2432--4-7 2428 8 8 0 p95 0.937 kv 0.048 wait 0.0
+edge-8-2432--4-8 2428 8 8 0 p95 0.937 kv 0.048 wait 0.0
+edge-8-2432-+4-8 2436 8 8 0 p95 1.079 kv 0.048 wait 0.0
+edge-8-2432-+4-9 2436 8 8 0 p95 1.078 kv 0.048 wait 0.0
+edge-8-2432--4-9 2428 8 8 0 p95 0.938 kv 0.048 wait 0.0
+quality-edge--4-0 2428 8 8 0 p95 1.358 kv 0.048 wait 0.0
+quality-edge-+4-0 2436 8 8 0 p95 1.078 kv 0.048 wait 0.0
+quality-edge--4-1 2428 8 8 0 p95 0.94 kv 0.048 wait 0.0
+quality-edge-+4-1 2436 8 8 0 p95 1.078 kv 0.048 wait 0.0
+quality-edge--4-2 2428 8 8 0 p95 0.943 kv 0.048 wait 0.0
+quality-edge-+4-2 2436 8 8 0 p95 1.081 kv 0.048 wait 0.0
+quality-edge--4-3 2428 8 8 0 p95 0.941 kv 0.048 wait 0.0
+quality-edge-+4-3 2436 8 8 0 p95 1.075 kv 0.048 wait 0.0
+quality-edge--4-4 2428 8 8 0 p95 0.94 kv 0.048 wait 0.0
+quality-edge-+4-4 2436 8 8 0 p95 1.078 kv 0.048 wait 0.0
+confirm-00 1728 10 10 0 p95 1.09 kv 0.048 wait 2.0
+confirm-01 1728 10 10 0 p95 1.09 kv 0.048 wait 2.0
+confirm-02 1728 10 10 0 p95 1.091 kv 0.048 wait 2.0
+confirm-03 1728 10 10 0 p95 1.091 kv 0.048 wait 2.0
+confirm-04 1728 10 10 0 p95 1.083 kv 0.048 wait 2.0
+prime-cache-0 3500 1 1 0 p95 0.343 kv 0.0 wait 0.0
+quality-cache-0 3500 1 1 0 p95 0.16 kv 0.0 wait 0.0
+prime-cache-1 3500 1 1 0 p95 0.34 kv 0.0 wait 0.0
+quality-cache-1 3500 1 1 0 p95 0.173 kv 0.0 wait 0.0
+prime-cache-2 3500 1 1 0 p95 0.343 kv 0.0 wait 0.0
+quality-cache-2 3500 1 1 0 p95 0.158 kv 0.0 wait 0.0
+cache-tail-cold-0 2436 1 1 0 p95 0.336 kv 0.0 wait 0.0
+cache-tail-hit-0 2436 1 1 0 p95 0.156 kv 0.0 wait 0.0
+cache-tail-cold-1 2436 1 1 0 p95 0.339 kv 0.0 wait 0.0
+cache-tail-hit-1 2436 1 1 0 p95 0.165 kv 0.0 wait 0.0
+cache-tail-cold-2 2436 1 1 0 p95 0.339 kv 0.0 wait 0.0
+cache-tail-hit-2 2436 1 1 0 p95 0.157 kv 0.0 wait 0.0
+width-41-0 256 41 41 0 p95 0.938 kv 0.245 wait 0.0
+width-41-1 256 41 41 0 p95 0.937 kv 0.245 wait 0.0
+width-41-2 256 41 41 0 p95 0.968 kv 0.245 wait 0.0
+width-97-0 256 97 97 0 p95 2.127 kv 0.544 wait 51.0
+width-97-1 256 97 97 0 p95 2.124 kv 0.544 wait 51.0
+width-97-2 256 97 97 0 p95 2.107 kv 0.544 wait 51.0
+width-193-0 256 193 193 0 p95 4.814 kv 0.993 wait 159.0
+width-193-1 256 193 193 0 p95 4.822 kv 0.993 wait 156.0
+width-193-2 256 193 193 0 p95 4.829 kv 0.993 wait 156.0
+raon-tail-test

@@ -1,0 +1,32 @@
+GPU 0: NVIDIA A100-SXM4-40GB (UUID: GPU-c389ffad-10db-1982-4d4f-6933297fb639)
+name, uuid, memory.total [MiB], driver_version
+NVIDIA A100-SXM4-40GB, GPU-c389ffad-10db-1982-4d4f-6933297fb639, 40960 MiB, 580.196.07
+7dcdc8a35f1d76a03fa74af6c022ff6be0ef3bf0
+47752d33008f5dd7cc91d875f1b798d1f1ad8f6a0e84aac9e67cbb49f9da16af  Raon-1-mini/tokenizer.json
+34a9f0219d315211631885b22d8e4973943c092ef319b57c11853127e392b0ac  Raon-1-mini/chat_template.jinja
+c228c6f8c70fff3eb70bca329207643ca6201bc445b9024d39d3656f8f20806e  Raon-1-mini/config.json
+95e81dcc31a8218d60eb589b0cbfa990f5cd50959e13f5bda1519a8bb8c4f4cf  Raon-1-mini-nvfp4/config.json
+manifest.json KRAFTON/Raon-1-mini 0e4f53b9a81dd0fac2da1cf0967a8a960b9f7e25
+nvfp4-manifest.json KRAFTON/Raon-1-mini-nvfp4 8ccc6b00cca31b79384eef106cc6e53b5d693b11
+fork-tree.json vllm 7dcdc8a35f1d76a03fa74af6c022ff6be0ef3bf0
+User=admin2
+ActiveState=active
+FragmentPath=/etc/systemd/system/raon-vllm.service
+UnitFileState=enabled
+85a7c3796c50f798783fa40cb321d2f149fe17dec305490fdacf91d74821d38d  profiler/import_costs.py
+3ef707d9ad2f61ab04bb81b2463560fd643e723da31b21aaa39c598f4076245b  profiler/import_counters.py
+f248a86295a028f0ff9ce34c70c4a0cbc245045acfe8b6cba3a43b1ced7c47d2  profiler/install.py
+c7fa2b0a6b84aa27d69eb0e8a9f15af15ed5e8f9fc42c2da8ebf08b2d8a8dc80  profiler/raon_deep.py
+933aca8945e48a416a80e31faef4caf883f16509e61fec2ba1851cfcaa51449f  profiler/raon_macro.py
+eb423df17e65581bd52e0c94a2fb4c3ba9a220921e356cf24a22f8d69296ae36  profiler/raon_profile.py
+8cdf402660c1d54e93a1f867f185feb0acff81aac3d3e6a641a6d931bc39adb3  schedule.jsonl
+-certificates (20261130ubuntu0.22.04.1) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+ ---> Removed intermediate container ab34b1093759
+ ---> 3e24af768f09
+Step 3/6 : COPY python/ /home/admin2/.local/share/uv/python/
+ ---> 58f33f7052d1
+Step 4/6 : COPY runtime/ /home/admin2/raon-vllm/runtime/

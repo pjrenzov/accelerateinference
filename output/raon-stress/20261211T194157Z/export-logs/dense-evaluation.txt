@@ -1,0 +1,143 @@
+2986 2978 227.1 {'Marlin dense': 84.8, 'Marlin MoE': 61.9, 'Other kernels': 42.7, 'Recurrent attention': 17.8}
+10 0 25.1 {'Other GEMM': 11.1, 'Other kernels': 6.1, 'Marlin dense': 3.6, 'Marlin MoE': 3.1}
+10 0 25.0 {'Other GEMM': 11.1, 'Other kernels': 6.1, 'Marlin dense': 3.5, 'Marlin MoE': 3.1}
+10 0 25.1 {'Other GEMM': 11.1, 'Other kernels': 6.2, 'Marlin dense': 3.4, 'Marlin MoE': 3.2}
+9 0 24.7 {'Other GEMM': 11.1, 'Other kernels': 5.9, 'Marlin dense': 3.6, 'Marlin MoE': 3.0}
+6 0 22.0 {'Other GEMM': 10.4, 'Other kernels': 4.9, 'Marlin dense': 3.3, 'Marlin MoE': 2.5}
+4 0 20.4 {'Other GEMM': 10.0, 'Other kernels': 4.3, 'Marlin dense': 3.4, 'Marlin MoE': 1.9}
+2 0 19.3 {'Other GEMM': 10.0, 'Other kernels': 3.7, 'Marlin dense': 3.4, 'Marlin MoE': 1.6}
+Marlin dense share in traced prefills: 0.374; minimum to investigate: 0.100
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon   5.12kB
+Step 1/4 : ARG BASE=raon-exp-prof:20261211
+Step 2/4 : FROM ${BASE}
+ ---> 0d2697995c9a
+Step 3/4 : COPY patch.py /tmp/raon-a100-dense-patch.py
+ ---> 0bf3e06ceac5
+Step 4/4 : RUN python /tmp/raon-a100-dense-patch.py
+ ---> Running in 83e3519715ab
+ ---> Removed intermediate container 83e3519715ab
+ ---> 64111c0ff105
+Successfully built 64111c0ff105
+Successfully tagged raon-dense-prof:a100-v1
+18dac0e568e20b9d4d536d4fa1e04e9c9d2a5a682b2ee5534da9c3f686feb6af  build/dense-prefill/Dockerfile
+a016f53f860abbf7fec2b079e365134c29ae14347bda6f95140440eb6b2ac972  build/dense-prefill/patch.py
+Running timer as unit: raon-context-guard-optcheck.timer
+Will run service as unit: raon-context-guard-optcheck.service
+748a16e8437427d9ec0cc49940ec960493cb90128ad39dbbb402f65583c0d946
+warm-standard-256 256 1 1 0 p95 68.754 kv 0.0 wait 0.0
+warm-standard-4096 4096 1 1 0 p95 0.366 kv 0.0 wait 0.0
+warm-standard-100000 100000 1 1 0 p95 13.827 kv 0.1 wait 0.0
+near-0.85-0 1469 10 10 0 p95 2.566 kv 0.0 wait 0.0
+near-0.85-1 1469 10 10 0 p95 0.849 kv 0.033 wait 0.0
+near-0.85-2 1469 10 10 0 p95 0.852 kv 0.033 wait 0.0
+near-0.85-3 1469 10 10 0 p95 0.853 kv 0.033 wait 0.0
+near-0.92-0 1590 10 10 0 p95 2.071 kv 0.065 wait 6.0
+near-0.92-1 1590 10 10 0 p95 0.853 kv 0.033 wait 0.0
+near-0.92-2 1590 10 10 0 p95 0.851 kv 0.033 wait 0.0
+near-0.92-3 1590 10 10 0 p95 0.851 kv 0.033 wait 0.0
+near-1.0-0 1728 10 10 0 p95 0.904 kv 0.073 wait 0.0
+near-1.0-1 1728 10 10 0 p95 0.91 kv 0.073 wait 0.0
+near-1.0-2 1728 10 10 0 p95 0.902 kv 0.073 wait 0.0
+near-1.0-3 1728 10 10 0 p95 0.903 kv 0.073 wait 0.0
+near-1.08-0 1866 10 10 0 p95 0.954 kv 0.082 wait 0.0
+near-1.08-1 1866 10 10 0 p95 0.958 kv 0.082 wait 0.0
+near-1.08-2 1866 10 10 0 p95 0.957 kv 0.082 wait 0.0
+near-1.08-3 1866 10 10 0 p95 0.955 kv 0.082 wait 0.0
+incident-warm 1728 10 10 0 p95 0.915 kv 0.082 wait 0.0
+confirm-00 1728 10 10 0 p95 0.906 kv 0.073 wait 0.0
+confirm-01 1728 10 10 0 p95 0.905 kv 0.073 wait 0.0
+confirm-02 1728 10 10 0 p95 0.902 kv 0.073 wait 0.0
+confirm-03 1728 10 10 0 p95 0.905 kv 0.073 wait 0.0
+confirm-04 1728 10 10 0 p95 0.904 kv 0.073 wait 0.0
+confirm-05 1728 10 10 0 p95 0.903 kv 0.073 wait 0.0
+confirm-06 1728 10 10 0 p95 0.901 kv 0.073 wait 0.0
+confirm-07 1728 10 10 0 p95 0.9 kv 0.073 wait 0.0
+confirm-08 1728 10 10 0 p95 0.902 kv 0.073 wait 0.0
+confirm-09 1728 10 10 0 p95 0.901 kv 0.073 wait 0.0
+confirm-10 1728 10 10 0 p95 0.902 kv 0.073 wait 0.0
+confirm-11 1728 10 10 0 p95 0.904 kv 0.073 wait 0.0
+confirm-12 1728 10 10 0 p95 0.904 kv 0.073 wait 0.0
+confirm-13 1728 10 10 0 p95 0.905 kv 0.073 wait 0.0
+confirm-14 1728 10 10 0 p95 0.904 kv 0.073 wait 0.0
+confirm-15 1728 10 10 0 p95 0.907 kv 0.073 wait 0.0
+confirm-16 1728 10 10 0 p95 0.908 kv 0.073 wait 0.0
+confirm-17 1728 10 10 0 p95 0.901 kv 0.073 wait 0.0
+confirm-18 1728 10 10 0 p95 0.903 kv 0.073 wait 0.0
+confirm-19 1728 10 10 0 p95 0.903 kv 0.073 wait 0.0
+quality-00 1728 10 10 0 p95 1.337 kv 0.082 wait 2.0
+quality-01 1728 10 10 0 p95 0.907 kv 0.082 wait 0.0
+quality-02 1728 10 10 0 p95 0.905 kv 0.082 wait 0.0
+quality-03 1728 10 10 0 p95 0.906 kv 0.082 wait 0.0
+capacity-007-0 1728 7 7 0 p95 0.684 kv 0.0 wait 0.0
+capacity-007-1 1728 7 7 0 p95 0.664 kv 0.0 wait 0.0
+capacity-007-2 1728 7 7 0 p95 0.71 kv 0.0 wait 0.0
+capacity-007-3 1728 7 7 0 p95 0.667 kv 0.0 wait 0.0
+capacity-007-4 1728 7 7 0 p95 0.666 kv 0.0 wait 0.0
+capacity-008-0 1728 8 8 0 p95 0.718 kv 0.0 wait 0.0
+capacity-008-1 1728 8 8 0 p95 0.718 kv 0.0 wait 0.0
+capacity-008-2 1728 8 8 0 p95 0.718 kv 0.0 wait 0.0
+capacity-008-3 1728 8 8 0 p95 0.719 kv 0.0 wait 0.0
+capacity-008-4 1728 8 8 0 p95 0.72 kv 0.0 wait 0.0
+capacity-009-0 1728 9 9 0 p95 0.848 kv 0.008 wait 0.0
+capacity-009-1 1728 9 9 0 p95 0.849 kv 0.008 wait 0.0
+capacity-009-2 1728 9 9 0 p95 0.85 kv 0.008 wait 0.0
+capacity-009-3 1728 9 9 0 p95 0.851 kv 0.024 wait 0.0
+capacity-009-4 1728 9 9 0 p95 0.849 kv 0.008 wait 0.0
+capacity-010-0 1728 10 10 0 p95 0.899 kv 0.073 wait 0.0
+capacity-010-1 1728 10 10 0 p95 0.897 kv 0.073 wait 0.0
+capacity-010-2 1728 10 10 0 p95 0.896 kv 0.073 wait 0.0
+capacity-010-3 1728 10 10 0 p95 0.897 kv 0.073 wait 0.0
+capacity-010-4 1728 10 10 0 p95 0.897 kv 0.073 wait 0.0
+capacity-011-0 1728 11 11 0 p95 1.029 kv 0.082 wait 1.0
+capacity-011-1 1728 11 11 0 p95 1.028 kv 0.082 wait 1.0
+capacity-011-2 1728 11 11 0 p95 1.027 kv 0.082 wait 1.0
+capacity-011-3 1728 11 11 0 p95 1.03 kv 0.082 wait 1.0
+capacity-011-4 1728 11 11 0 p95 1.027 kv 0.082 wait 1.0
+capacity-012-0 1728 12 12 0 p95 1.091 kv 0.082 wait 2.0
+capacity-012-1 1728 12 12 0 p95 1.09 kv 0.082 wait 2.0
+capacity-012-2 1728 12 12 0 p95 1.09 kv 0.082 wait 2.0
+capacity-012-3 1728 12 12 0 p95 1.089 kv 0.082 wait 2.0
+capacity-012-4 1728 12 12 0 p95 1.09 kv 0.082 wait 2.0
+capacity-013-0 1728 13 13 0 p95 1.216 kv 0.082 wait 3.0
+capacity-013-1 1728 13 13 0 p95 1.219 kv 0.082 wait 3.0
+capacity-013-2 1728 13 13 0 p95 1.227 kv 0.082 wait 3.0
+capacity-013-3 1728 13 13 0 p95 1.22 kv 0.082 wait 3.0
+capacity-013-4 1728 13 13 0 p95 1.218 kv 0.082 wait 3.0
+edge-8-2432--4-0 2428 8 8 0 p95 0.774 kv 0.0 wait 0.0
+edge-8-2432-+4-0 2436 8 8 0 p95 0.912 kv 0.059 wait 0.0
+edge-8-2432-+4-1 2436 8 8 0 p95 0.907 kv 0.059 wait 0.0
+edge-8-2432--4-1 2428 8 8 0 p95 0.771 kv 0.0 wait 0.0
+edge-8-2432--4-2 2428 8 8 0 p95 0.77 kv 0.0 wait 0.0
+edge-8-2432-+4-2 2436 8 8 0 p95 0.906 kv 0.059 wait 0.0
+edge-8-2432-+4-3 2436 8 8 0 p95 0.909 kv 0.059 wait 0.0
+edge-8-2432--4-3 2428 8 8 0 p95 0.773 kv 0.0 wait 0.0
+edge-8-2432--4-4 2428 8 8 0 p95 0.772 kv 0.0 wait 0.0
+edge-8-2432-+4-4 2436 8 8 0 p95 0.91 kv 0.059 wait 0.0
+edge-8-2461--4-0 2457 8 8 0 p95 0.915 kv 0.059 wait 0.0
+edge-8-2461-+4-0 2465 8 8 0 p95 0.932 kv 0.067 wait 0.0
+edge-8-2461-+4-1 2465 8 8 0 p95 0.909 kv 0.059 wait 0.0
+edge-8-2461--4-1 2457 8 8 0 p95 0.911 kv 0.059 wait 0.0
+edge-8-2461--4-2 2457 8 8 0 p95 0.905 kv 0.059 wait 0.0
+edge-8-2461-+4-2 2465 8 8 0 p95 0.909 kv 0.059 wait 0.0
+edge-8-2461-+4-3 2465 8 8 0 p95 0.906 kv 0.059 wait 0.0
+edge-8-2461--4-3 2457 8 8 0 p95 0.908 kv 0.059 wait 0.0
+edge-8-2461--4-4 2457 8 8 0 p95 0.923 kv 0.067 wait 0.0
+edge-8-2461-+4-4 2465 8 8 0 p95 0.913 kv 0.059 wait 0.0
+edge-10-2442--4-0 2438 10 10 0 p95 1.092 kv 0.082 wait 0.0
+edge-10-2442-+4-0 2446 10 10 0 p95 1.091 kv 0.082 wait 0.0
+edge-10-2442-+4-1 2446 10 10 0 p95 1.093 kv 0.082 wait 0.0
+edge-10-2442--4-1 2438 10 10 0 p95 1.094 kv 0.082 wait 0.0
+edge-10-2442--4-2 2438 10 10 0 p95 1.09 kv 0.082 wait 0.0
+edge-10-2442-+4-2 2446 10 10 0 p95 1.095 kv 0.082 wait 0.0
+edge-10-2442-+4-3 2446 10 10 0 p95 1.097 kv 0.082 wait 0.0
+edge-10-2442--4-3 2438 10 10 0 p95 1.106 kv 0.082 wait 0.0
+edge-10-2442--4-4 2438 10 10 0 p95 1.087 kv 0.082 wait 0.0
+edge-10-2442-+4-4 2446 10 10 0 p95 1.097 kv 0.082 wait 0.0
+kernel-capture 1728 10 10 0 p95 1.614 kv 0.082 wait 2.0
+cliff-trace--4-paired 2428 8 8 0 p95 1.394 kv 0.065 wait 2.0
+cliff-trace-+4-paired 2436 8 8 0 p95 2.56 kv 0.067 wait 2.0
+raon-context-stress

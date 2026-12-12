@@ -1,0 +1,87 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon  3.584kB
+Step 1/5 : ARG BASE=raon-exp-prof:20261211
+Step 2/5 : FROM ${BASE}
+ ---> 64a6a0417645
+Step 3/5 : ENV VLLM_USE_BREAKABLE_CUDAGRAPH=1
+ ---> Running in 4317cd606900
+ ---> Removed intermediate container 4317cd606900
+ ---> 7d2e64587cc2
+Step 4/5 : COPY limit.py /tmp/raon-tail-graph-limit.py
+ ---> 0cac24fb4577
+Step 5/5 : RUN python /tmp/raon-tail-graph-limit.py
+ ---> Running in 397016e1c77b
+ ---> Removed intermediate container 397016e1c77b
+ ---> a5c974bc5697
+Successfully built a5c974bc5697
+Successfully tagged raon-tail-finalplain:probe1
+sha256:6531def238ce9cb5c47dd4eb59efe5597d82f2bb39218bc3b00bd5500ea6df6a [raon-exp-base:20261211]
+sha256:0d2697995c9ad5436b4f0bb73d4063397e1f2094faf8e059dc2704266c87f9c1 [raon-exp-prof:20261211]
+Running timer as unit: raon-tail-guard-finalplain.timer
+Will run service as unit: raon-tail-guard-finalplain.service
+08018bfc1bba71df383176862456941bc5a8abc3969ae0892fd2a789fa2816d9
+warm-standard-256 256 1 1 0 p95 68.901 kv 0.0 wait 0.0
+warm-standard-4096 4096 1 1 0 p95 0.372 kv 0.0 wait 0.0
+warm-standard-100000 100000 1 1 0 p95 15.138 kv 0.074 wait 0.0
+edge-warm-2428 2428 8 8 0 p95 3.778 kv 0.024 wait 4.0
+edge-warm-2436 2436 8 8 0 p95 1.389 kv 0.047 wait 0.0
+edge-8-2432--4-0 2428 8 8 0 p95 0.908 kv 0.047 wait 0.0
+edge-8-2432-+4-0 2436 8 8 0 p95 0.931 kv 0.049 wait 0.0
+edge-8-2432-+4-1 2436 8 8 0 p95 0.931 kv 0.049 wait 0.0
+edge-8-2432--4-1 2428 8 8 0 p95 0.909 kv 0.047 wait 0.0
+edge-8-2432--4-2 2428 8 8 0 p95 0.911 kv 0.047 wait 0.0
+edge-8-2432-+4-2 2436 8 8 0 p95 0.934 kv 0.049 wait 0.0
+edge-8-2432-+4-3 2436 8 8 0 p95 0.929 kv 0.049 wait 0.0
+edge-8-2432--4-3 2428 8 8 0 p95 0.91 kv 0.047 wait 0.0
+edge-8-2432--4-4 2428 8 8 0 p95 0.91 kv 0.047 wait 0.0
+edge-8-2432-+4-4 2436 8 8 0 p95 0.929 kv 0.049 wait 0.0
+edge-8-2432-+4-5 2436 8 8 0 p95 0.928 kv 0.049 wait 0.0
+edge-8-2432--4-5 2428 8 8 0 p95 0.913 kv 0.047 wait 0.0
+edge-8-2432--4-6 2428 8 8 0 p95 0.91 kv 0.047 wait 0.0
+edge-8-2432-+4-6 2436 8 8 0 p95 0.933 kv 0.049 wait 0.0
+edge-8-2432-+4-7 2436 8 8 0 p95 0.927 kv 0.049 wait 0.0
+edge-8-2432--4-7 2428 8 8 0 p95 0.908 kv 0.047 wait 0.0
+edge-8-2432--4-8 2428 8 8 0 p95 0.912 kv 0.047 wait 0.0
+edge-8-2432-+4-8 2436 8 8 0 p95 0.928 kv 0.049 wait 0.0
+edge-8-2432-+4-9 2436 8 8 0 p95 0.928 kv 0.049 wait 0.0
+edge-8-2432--4-9 2428 8 8 0 p95 0.915 kv 0.047 wait 0.0
+quality-edge--4-0 2428 8 8 0 p95 1.558 kv 0.049 wait 0.0
+quality-edge-+4-0 2436 8 8 0 p95 0.934 kv 0.049 wait 0.0
+quality-edge--4-1 2428 8 8 0 p95 0.915 kv 0.047 wait 0.0
+quality-edge-+4-1 2436 8 8 0 p95 0.935 kv 0.049 wait 0.0
+quality-edge--4-2 2428 8 8 0 p95 0.914 kv 0.047 wait 0.0
+quality-edge-+4-2 2436 8 8 0 p95 0.934 kv 0.049 wait 0.0
+quality-edge--4-3 2428 8 8 0 p95 0.913 kv 0.047 wait 0.0
+quality-edge-+4-3 2436 8 8 0 p95 0.931 kv 0.049 wait 0.0
+quality-edge--4-4 2428 8 8 0 p95 0.916 kv 0.047 wait 0.0
+quality-edge-+4-4 2436 8 8 0 p95 0.933 kv 0.049 wait 0.0
+confirm-00 1728 10 10 0 p95 1.065 kv 0.047 wait 2.0
+confirm-01 1728 10 10 0 p95 1.06 kv 0.059 wait 0.0
+confirm-02 1728 10 10 0 p95 1.061 kv 0.059 wait 0.0
+confirm-03 1728 10 10 0 p95 1.062 kv 0.059 wait 0.0
+confirm-04 1728 10 10 0 p95 1.059 kv 0.059 wait 0.0
+prime-cache-0 3500 1 1 0 p95 0.33 kv 0.0 wait 0.0
+quality-cache-0 3500 1 1 0 p95 0.153 kv 0.0 wait 0.0
+prime-cache-1 3500 1 1 0 p95 0.334 kv 0.0 wait 0.0
+quality-cache-1 3500 1 1 0 p95 0.153 kv 0.0 wait 0.0
+prime-cache-2 3500 1 1 0 p95 0.329 kv 0.0 wait 0.0
+quality-cache-2 3500 1 1 0 p95 0.154 kv 0.0 wait 0.0
+cache-tail-cold-0 2436 1 1 0 p95 0.71 kv 0.0 wait 0.0
+cache-tail-hit-0 2436 1 1 0 p95 0.045 kv 0.0 wait 0.0
+cache-tail-cold-1 2436 1 1 0 p95 0.224 kv 0.0 wait 0.0
+cache-tail-hit-1 2436 1 1 0 p95 0.045 kv 0.0 wait 0.0
+cache-tail-cold-2 2436 1 1 0 p95 0.223 kv 0.0 wait 0.0
+cache-tail-hit-2 2436 1 1 0 p95 0.045 kv 0.0 wait 0.0
+width-41-0 256 41 41 0 p95 0.924 kv 0.243 wait 0.0
+width-41-1 256 41 41 0 p95 0.908 kv 0.243 wait 0.0
+width-41-2 256 41 41 0 p95 0.909 kv 0.243 wait 0.0
+width-97-0 256 97 97 0 p95 2.069 kv 0.54 wait 51.0
+width-97-1 256 97 97 0 p95 2.084 kv 0.54 wait 51.0
+width-97-2 256 97 97 0 p95 2.067 kv 0.54 wait 51.0
+width-193-0 256 193 193 0 p95 4.719 kv 0.991 wait 159.0
+width-193-1 256 193 193 0 p95 4.736 kv 0.991 wait 156.0
+width-193-2 256 193 193 0 p95 4.768 kv 0.991 wait 155.0
+raon-tail-test

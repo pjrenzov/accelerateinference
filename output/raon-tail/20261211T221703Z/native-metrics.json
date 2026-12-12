@@ -1,0 +1,212 @@
+{
+  "reference": {
+    "below": {
+      "count": 80,
+      "mean_server_ttft_s": 0.6631775259971618,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.13408336738730214,
+      "mean_prefill_s": 0.39976309146277345,
+      "mean_e2e_s": 1.0458834439516067,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "above": {
+      "count": 80,
+      "mean_server_ttft_s": 0.6993727892637253,
+      "native_ttft_p95_bucket_le": 2.5,
+      "server_within_1s": 60.0,
+      "mean_queue_s": 0.13376609978754458,
+      "mean_prefill_s": 0.43545723933730185,
+      "mean_e2e_s": 1.1697953253984452,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "ten": {
+      "count": 50,
+      "mean_server_ttft_s": 0.7558564853668213,
+      "native_ttft_p95_bucket_le": 2.5,
+      "server_within_1s": 39.0,
+      "mean_queue_s": 0.2321934308003256,
+      "mean_prefill_s": 0.3949463529601053,
+      "mean_e2e_s": 1.193394455909729,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    }
+  },
+  "graph": {
+    "below": {
+      "count": 80,
+      "mean_server_ttft_s": 0.6386855036020279,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.1285009465375424,
+      "mean_prefill_s": 0.38736488346266923,
+      "mean_e2e_s": 1.0151804119348526,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "above": {
+      "count": 80,
+      "mean_server_ttft_s": 0.6532533407211304,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.12915126952507308,
+      "mean_prefill_s": 0.3998959857375667,
+      "mean_e2e_s": 1.0471940070390702,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "ten": {
+      "count": 50,
+      "mean_server_ttft_s": 0.7302390670776367,
+      "native_ttft_p95_bucket_le": 2.5,
+      "server_within_1s": 40.0,
+      "mean_queue_s": 0.22475454646038998,
+      "mean_prefill_s": 0.3840590373995656,
+      "mean_e2e_s": 1.1575868940353393,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    }
+  },
+  "selective": {
+    "below": {
+      "count": 80,
+      "mean_server_ttft_s": 0.639394098520279,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.12827659347512962,
+      "mean_prefill_s": 0.38788669584987473,
+      "mean_e2e_s": 1.014865416288376,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "above": {
+      "count": 80,
+      "mean_server_ttft_s": 0.6520324647426605,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.12862614830019084,
+      "mean_prefill_s": 0.39970971410020867,
+      "mean_e2e_s": 1.046294704079628,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "ten": {
+      "count": 50,
+      "mean_server_ttft_s": 0.732216477394104,
+      "native_ttft_p95_bucket_le": 2.5,
+      "server_within_1s": 40.0,
+      "mean_queue_s": 0.2242036581197317,
+      "mean_prefill_s": 0.3834933950204868,
+      "mean_e2e_s": 1.159910717010498,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    }
+  },
+  "recurrent": {
+    "below": {
+      "count": 80,
+      "mean_server_ttft_s": 0.641759505867958,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.12906902210006593,
+      "mean_prefill_s": 0.3888991491623074,
+      "mean_e2e_s": 1.0166842550039292,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "above": {
+      "count": 80,
+      "mean_server_ttft_s": 0.6463474065065384,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.1285089879750103,
+      "mean_prefill_s": 0.392357330924915,
+      "mean_e2e_s": 1.0289599925279618,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "ten": {
+      "count": 50,
+      "mean_server_ttft_s": 0.737566409111023,
+      "native_ttft_p95_bucket_le": 2.5,
+      "server_within_1s": 40.0,
+      "mean_queue_s": 0.22355370398006927,
+      "mean_prefill_s": 0.38502541047964767,
+      "mean_e2e_s": 1.1667770862579345,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    }
+  },
+  "stockplain": {
+    "below": {
+      "count": 80,
+      "mean_server_ttft_s": 0.6619435757398605,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.13363697874979152,
+      "mean_prefill_s": 0.3990424615123175,
+      "mean_e2e_s": 1.0442627489566803,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "above": {
+      "count": 80,
+      "mean_server_ttft_s": 0.6972583115100861,
+      "native_ttft_p95_bucket_le": 2.5,
+      "server_within_1s": 60.0,
+      "mean_queue_s": 0.13364282848715447,
+      "mean_prefill_s": 0.43428235488786415,
+      "mean_e2e_s": 1.1672593533992768,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "ten": {
+      "count": 50,
+      "mean_server_ttft_s": 0.7576409578323364,
+      "native_ttft_p95_bucket_le": 2.5,
+      "server_within_1s": 36.0,
+      "mean_queue_s": 0.23307641414030514,
+      "mean_prefill_s": 0.3952213400194887,
+      "mean_e2e_s": 1.1934965229034424,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    }
+  },
+  "finalplain": {
+    "below": {
+      "count": 80,
+      "mean_server_ttft_s": 0.6394999861717224,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.12846227882528183,
+      "mean_prefill_s": 0.3881267364125961,
+      "mean_e2e_s": 1.0151192486286162,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "above": {
+      "count": 80,
+      "mean_server_ttft_s": 0.644642424583435,
+      "native_ttft_p95_bucket_le": 1.0,
+      "server_within_1s": 80.0,
+      "mean_queue_s": 0.12867904712484232,
+      "mean_prefill_s": 0.392283085737381,
+      "mean_e2e_s": 1.0268029302358628,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    },
+    "ten": {
+      "count": 50,
+      "mean_server_ttft_s": 0.7365087413787842,
+      "native_ttft_p95_bucket_le": 2.5,
+      "server_within_1s": 40.0,
+      "mean_queue_s": 0.22473325911974826,
+      "mean_prefill_s": 0.3845451230400067,
+      "mean_e2e_s": 1.163752326965332,
+      "prefix_hits": 0.0,
+      "preemptions": 0.0
+    }
+  }
+}

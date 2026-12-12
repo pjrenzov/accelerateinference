@@ -1,0 +1,673 @@
+{
+  "mitigation/burst-clean": {
+    "probe_timing": {
+      "dispatch_to_first_scheduled_s": 0.048520803451538086,
+      "first_scheduled_to_first_content_s": 0.2361311912536621,
+      "ttft_s": 0.2846519947052002
+    },
+    "waits": {},
+    "counts": {
+      "batch": 3247,
+      "gpu": 3247
+    },
+    "width": {
+      "1": 2058,
+      "2": 567,
+      "3": 622
+    },
+    "width_with_waiting": {},
+    "running_with_waiting": {},
+    "max_waiting": 0,
+    "peak_kv": 0.01189296333002976,
+    "gpu50_ms": 103.926781,
+    "gpu95_ms": 112.34294,
+    "queue_gpu50_ms": null,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "mitigation/short-0p3125-r1": {
+    "probe_timing": null,
+    "waits": {},
+    "counts": {
+      "batch": 1464,
+      "gpu": 1464
+    },
+    "width": {
+      "1": 60,
+      "2": 1200,
+      "3": 204
+    },
+    "width_with_waiting": {},
+    "running_with_waiting": {},
+    "max_waiting": 0,
+    "peak_kv": 0.01189296333002976,
+    "gpu50_ms": 104.453117,
+    "gpu95_ms": 115.763353,
+    "queue_gpu50_ms": null,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "mitigation/short-0p3125-r2": {
+    "probe_timing": null,
+    "waits": {},
+    "counts": {
+      "batch": 1465,
+      "gpu": 1465
+    },
+    "width": {
+      "1": 61,
+      "2": 1201,
+      "3": 203
+    },
+    "width_with_waiting": {},
+    "running_with_waiting": {},
+    "max_waiting": 0,
+    "peak_kv": 0.01189296333002976,
+    "gpu50_ms": 104.658943,
+    "gpu95_ms": 115.016707,
+    "queue_gpu50_ms": null,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "mitigation/short-0p5-r1": {
+    "probe_timing": null,
+    "waits": {},
+    "counts": {
+      "batch": 920,
+      "gpu": 920
+    },
+    "width": {
+      "1": 37,
+      "2": 37,
+      "3": 423,
+      "4": 423
+    },
+    "width_with_waiting": {},
+    "running_with_waiting": {},
+    "max_waiting": 0,
+    "peak_kv": 0.015857284440039643,
+    "gpu50_ms": 107.337215,
+    "gpu95_ms": 129.112572,
+    "queue_gpu50_ms": null,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "mitigation/short-0p5-r2": {
+    "probe_timing": null,
+    "waits": {},
+    "counts": {
+      "batch": 921,
+      "gpu": 921
+    },
+    "width": {
+      "1": 38,
+      "2": 36,
+      "3": 426,
+      "4": 421
+    },
+    "width_with_waiting": {},
+    "running_with_waiting": {},
+    "max_waiting": 0,
+    "peak_kv": 0.015857284440039643,
+    "gpu50_ms": 106.151939,
+    "gpu95_ms": 129.223679,
+    "queue_gpu50_ms": null,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/burst-clean": {
+    "probe_timing": {
+      "dispatch_to_first_scheduled_s": 20.26676106452942,
+      "first_scheduled_to_first_content_s": 0.24272823333740234,
+      "ttft_s": 20.50948929786682
+    },
+    "waits": {
+      "slots": 56
+    },
+    "counts": {
+      "batch": 3257,
+      "gpu": 3257,
+      "wait": 56
+    },
+    "width": {
+      "1": 1456,
+      "2": 1801
+    },
+    "width_with_waiting": {
+      "2": 1698,
+      "1": 56
+    },
+    "running_with_waiting": {
+      "2": 1754
+    },
+    "max_waiting": 11,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 104.117249,
+    "gpu95_ms": 113.724008,
+    "queue_gpu50_ms": 104.841217,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/burst-trace": {
+    "probe_timing": {
+      "dispatch_to_first_scheduled_s": 19.756742000579834,
+      "first_scheduled_to_first_content_s": 1.4290335178375244,
+      "ttft_s": 21.18577551841736
+    },
+    "waits": {
+      "slots": 62
+    },
+    "counts": {
+      "batch": 3042,
+      "gpu": 3042,
+      "wait": 62,
+      "capture": 2
+    },
+    "width": {
+      "1": 1026,
+      "2": 2016
+    },
+    "width_with_waiting": {
+      "2": 1865,
+      "1": 62
+    },
+    "running_with_waiting": {
+      "2": 1927
+    },
+    "max_waiting": 13,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 118.053345,
+    "gpu95_ms": 128.020226,
+    "queue_gpu50_ms": 119.172447,
+    "captures": [
+      {
+        "id": 138435,
+        "step": "diagnostic-a551938d3241441a84fcf9428a33c7d8",
+        "end_event": 1797014315.022,
+        "start": 1797014314.3143399,
+        "end": 1797014314.7557683,
+        "status": "recorded",
+        "kernels": 1750,
+        "activities": 1805,
+        "kernel_sum_us": 44247.058
+      },
+      {
+        "id": 138443,
+        "step": "diagnostic-1a1211f812654f3f9863f0cd8be24e31",
+        "end_event": 1797014315.698,
+        "start": 1797014315.0398538,
+        "end": 1797014315.4886756,
+        "status": "recorded",
+        "kernels": 1287,
+        "activities": 1321,
+        "kernel_sum_us": 21810.079
+      }
+    ],
+    "kernel_family_summed_us": {
+      "other kernels": 29812.873999999996,
+      "Marlin dense": 19489.814,
+      "Marlin MoE": 16754.448999999997
+    },
+    "top_kernel_summed_us": [
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        15175.799999999997
+      ],
+      [
+        "void cutlass::Kernel2<cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1>(cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1::Params)",
+        11967.544999999998
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 4, 4, 8, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        7027.167000000001
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        4444.864000000001
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 256, 4, 16, 4, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        3965.342000000001
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        1578.6490000000001
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 4, 8, 4, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        1572.692
+      ],
+      [
+        "void cutlass::Kernel2<cutlass_75_tensorop_s1688gemm_bf16_64x64_tn_align1>(cutlass_75_tensorop_s1688gemm_bf16_64x64_tn_align1::Params)",
+        1055.578
+      ]
+    ]
+  },
+  "profile/short-0p25-r1": {
+    "probe_timing": null,
+    "waits": {},
+    "counts": {
+      "batch": 1814,
+      "gpu": 1814
+    },
+    "width": {
+      "1": 556,
+      "2": 1258
+    },
+    "width_with_waiting": {},
+    "running_with_waiting": {},
+    "max_waiting": 0,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 105.19347,
+    "gpu95_ms": 114.379365,
+    "queue_gpu50_ms": null,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-0p25-r2": {
+    "probe_timing": null,
+    "waits": {},
+    "counts": {
+      "batch": 1815,
+      "gpu": 1815
+    },
+    "width": {
+      "1": 558,
+      "2": 1257
+    },
+    "width_with_waiting": {},
+    "running_with_waiting": {},
+    "max_waiting": 0,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 105.176064,
+    "gpu95_ms": 111.871281,
+    "queue_gpu50_ms": null,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-0p28125-r1": {
+    "probe_timing": null,
+    "waits": {},
+    "counts": {
+      "batch": 1634,
+      "gpu": 1634
+    },
+    "width": {
+      "1": 196,
+      "2": 1438
+    },
+    "width_with_waiting": {},
+    "running_with_waiting": {},
+    "max_waiting": 0,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 104.212479,
+    "gpu95_ms": 112.126616,
+    "queue_gpu50_ms": null,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-0p28125-r2": {
+    "probe_timing": null,
+    "waits": {
+      "slots": 1
+    },
+    "counts": {
+      "batch": 1622,
+      "gpu": 1622,
+      "wait": 1
+    },
+    "width": {
+      "1": 172,
+      "2": 1450
+    },
+    "width_with_waiting": {
+      "1": 1
+    },
+    "running_with_waiting": {
+      "2": 1
+    },
+    "max_waiting": 1,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 104.746498,
+    "gpu95_ms": 113.876836,
+    "queue_gpu50_ms": 103.828484,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-0p3125-r1": {
+    "probe_timing": null,
+    "waits": {
+      "slots": 46
+    },
+    "counts": {
+      "batch": 1589,
+      "gpu": 1589,
+      "wait": 46
+    },
+    "width": {
+      "1": 106,
+      "2": 1483
+    },
+    "width_with_waiting": {
+      "2": 1279,
+      "1": 46
+    },
+    "running_with_waiting": {
+      "2": 1325
+    },
+    "max_waiting": 4,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 104.822784,
+    "gpu95_ms": 113.882318,
+    "queue_gpu50_ms": 104.813568,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-0p3125-r2": {
+    "probe_timing": null,
+    "waits": {
+      "slots": 46
+    },
+    "counts": {
+      "batch": 1590,
+      "gpu": 1590,
+      "wait": 46
+    },
+    "width": {
+      "1": 108,
+      "2": 1482
+    },
+    "width_with_waiting": {
+      "2": 1250,
+      "1": 46
+    },
+    "running_with_waiting": {
+      "2": 1296
+    },
+    "max_waiting": 4,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 103.888897,
+    "gpu95_ms": 110.89198,
+    "queue_gpu50_ms": 103.961601,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-0p375-r1": {
+    "probe_timing": null,
+    "waits": {
+      "slots": 46
+    },
+    "counts": {
+      "batch": 1585,
+      "gpu": 1585,
+      "wait": 46
+    },
+    "width": {
+      "1": 98,
+      "2": 1487
+    },
+    "width_with_waiting": {
+      "2": 1406,
+      "1": 46
+    },
+    "running_with_waiting": {
+      "2": 1452
+    },
+    "max_waiting": 12,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 105.152512,
+    "gpu95_ms": 113.055333,
+    "queue_gpu50_ms": 105.204735,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-0p375-r2": {
+    "probe_timing": null,
+    "waits": {
+      "slots": 46
+    },
+    "counts": {
+      "batch": 1584,
+      "gpu": 1584,
+      "wait": 46
+    },
+    "width": {
+      "1": 96,
+      "2": 1488
+    },
+    "width_with_waiting": {
+      "2": 1405,
+      "1": 46
+    },
+    "running_with_waiting": {
+      "2": 1451
+    },
+    "max_waiting": 12,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 105.624062,
+    "gpu95_ms": 115.794532,
+    "queue_gpu50_ms": 105.635841,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-0p5-r1": {
+    "probe_timing": null,
+    "waits": {
+      "slots": 46
+    },
+    "counts": {
+      "batch": 1578,
+      "gpu": 1578,
+      "wait": 46
+    },
+    "width": {
+      "1": 84,
+      "2": 1494
+    },
+    "width_with_waiting": {
+      "2": 1430,
+      "1": 46
+    },
+    "running_with_waiting": {
+      "2": 1476
+    },
+    "max_waiting": 20,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 104.897537,
+    "gpu95_ms": 114.648625,
+    "queue_gpu50_ms": 104.96307,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-0p5-r2": {
+    "probe_timing": null,
+    "waits": {
+      "slots": 46
+    },
+    "counts": {
+      "batch": 1579,
+      "gpu": 1579,
+      "wait": 46
+    },
+    "width": {
+      "1": 86,
+      "2": 1493
+    },
+    "width_with_waiting": {
+      "2": 1431,
+      "1": 46
+    },
+    "running_with_waiting": {
+      "2": 1477
+    },
+    "max_waiting": 20,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 105.956352,
+    "gpu95_ms": 115.870001,
+    "queue_gpu50_ms": 105.997314,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-1-r1": {
+    "probe_timing": null,
+    "waits": {
+      "slots": 42
+    },
+    "counts": {
+      "batch": 1245,
+      "gpu": 1245,
+      "wait": 42
+    },
+    "width": {
+      "1": 63,
+      "2": 1182
+    },
+    "width_with_waiting": {
+      "2": 1164,
+      "1": 34
+    },
+    "running_with_waiting": {
+      "2": 1198
+    },
+    "max_waiting": 30,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 105.611267,
+    "gpu95_ms": 114.469685,
+    "queue_gpu50_ms": 105.613312,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "profile/short-1-r2": {
+    "probe_timing": null,
+    "waits": {
+      "slots": 42
+    },
+    "counts": {
+      "batch": 1249,
+      "gpu": 1249,
+      "wait": 42
+    },
+    "width": {
+      "1": 53,
+      "2": 1196
+    },
+    "width_with_waiting": {
+      "2": 1168,
+      "1": 34
+    },
+    "running_with_waiting": {
+      "2": 1202
+    },
+    "max_waiting": 30,
+    "peak_kv": 0.007928642220019877,
+    "gpu50_ms": 105.625603,
+    "gpu95_ms": 113.864906,
+    "queue_gpu50_ms": 105.635326,
+    "captures": [],
+    "kernel_family_summed_us": {},
+    "top_kernel_summed_us": []
+  },
+  "smoke-prof/kernel-smoke": {
+    "probe_timing": {
+      "dispatch_to_first_scheduled_s": 0.006501197814941406,
+      "first_scheduled_to_first_content_s": 1.684938907623291,
+      "ttft_s": 1.6914401054382324
+    },
+    "waits": {},
+    "counts": {
+      "batch": 2,
+      "gpu": 2,
+      "capture": 2
+    },
+    "width": {
+      "1": 2
+    },
+    "width_with_waiting": {},
+    "running_with_waiting": {},
+    "max_waiting": 0,
+    "peak_kv": 0.003964321110009883,
+    "gpu50_ms": 393.53936,
+    "gpu95_ms": 583.849871,
+    "queue_gpu50_ms": null,
+    "captures": [
+      {
+        "id": 269,
+        "step": "diagnostic-146478f3d97f42169b2a964f809b6d8d",
+        "end_event": 1797008056.287,
+        "start": 1797008055.2064362,
+        "end": 1797008056.0340016,
+        "status": "recorded",
+        "kernels": 1454,
+        "activities": 1508,
+        "kernel_sum_us": 39563.757
+      },
+      {
+        "id": 275,
+        "step": "diagnostic-e3c055a5674a4502afaa1ec0e97022e5",
+        "end_event": 1797008056.846,
+        "start": 1797008056.3035364,
+        "end": 1797008056.6410837,
+        "status": "recorded",
+        "kernels": 1230,
+        "activities": 1264,
+        "kernel_sum_us": 9168.514
+      }
+    ],
+    "kernel_family_summed_us": {
+      "other kernels": 16042.329999999984,
+      "Marlin dense": 16496.913000000008,
+      "Marlin MoE": 16193.028
+    },
+    "top_kernel_summed_us": [
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        14928.276000000002
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 4, 4, 8, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        6985.353000000001
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 256, 4, 16, 4, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        3948.5950000000003
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        2242.2780000000002
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 4, 8, 4, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        1532.5199999999995
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 2814749767106568l, 256, 1, 8, 8, true, 4, 2, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        1021.556
+      ],
+      [
+        "_mhc_site_mix",
+        911.8679999999997
+      ],
+      [
+        "void cutlass::Kernel2<cutlass_75_tensorop_bf16_s1688gemm_bf16_64x64_tn_align1>(cutlass_75_tensorop_bf16_s1688gemm_bf16_64x64_tn_align1::Params)",
+        899.3169999999998
+      ]
+    ]
+  }
+}
