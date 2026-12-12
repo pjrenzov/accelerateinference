@@ -1,0 +1,146 @@
+[
+  {
+    "index": 0,
+    "id": "rpa956ed721eecd6217d2f626353f7288f",
+    "sent": 1797028228.3471675,
+    "first": 1797028228.6431992,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 1072,
+      "total_tokens": 1080,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797028229.3741817,
+    "text": "The first eight readings are:\n\n**443,"
+  },
+  {
+    "index": 1,
+    "id": "rp6a537fe17a0d82031740d988f7b7e1d0",
+    "sent": 1797028228.3473818,
+    "first": 1797028228.8877802,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 1390,
+      "total_tokens": 1398,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797028229.3949175,
+    "text": "The first eight readings are:\n\n743, "
+  },
+  {
+    "index": 2,
+    "id": "rp83e058129bc405c3b22e67f62077b5f0",
+    "sent": 1797028228.3475285,
+    "first": 1797028228.8881516,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 1312,
+      "total_tokens": 1320,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797028229.3953793,
+    "text": "The first eight readings are:\n\n953, "
+  },
+  {
+    "index": 3,
+    "id": "rp4403eb38aa4f1d2270876287f54c4784",
+    "sent": 1797028228.3477645,
+    "first": 1797028228.8885102,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 504,
+      "total_tokens": 512,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797028229.3958013,
+    "text": "The first eight readings are:\n\n530, "
+  },
+  {
+    "index": 4,
+    "id": "rpeabdcf47a4e35af647a9944b895a4eec",
+    "sent": 1797028228.3479555,
+    "first": 1797028229.119112,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 1728,
+      "total_tokens": 1736,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797028229.4132621,
+    "text": "The first eight readings are:\n\n956, "
+  },
+  {
+    "index": 5,
+    "id": "rpc828d1c1c231d835b7e7464d1d9e5184",
+    "sent": 1797028228.3480985,
+    "first": 1797028229.119443,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 1549,
+      "total_tokens": 1557,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797028229.4137,
+    "text": "The first eight readings are:\n\n668, "
+  },
+  {
+    "index": 6,
+    "id": "rpe0614d642559635ec37a626c0939021a",
+    "sent": 1797028228.348241,
+    "first": 1797028229.3092263,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 1629,
+      "total_tokens": 1637,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797028229.4307487,
+    "text": "The first eight readings are:\n\n**731,"
+  },
+  {
+    "index": 7,
+    "id": "rpb96a6c5574dd8f40ccf3de4759b0f4bf",
+    "sent": 1797028228.34837,
+    "first": 1797028229.3146875,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 2436,
+      "total_tokens": 2444,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797028229.4361768,
+    "text": "The first eight readings are:\n\n843, "
+  }
+]

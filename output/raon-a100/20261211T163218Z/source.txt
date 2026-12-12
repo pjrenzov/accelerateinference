@@ -1,0 +1,10 @@
+Profiler repository 3b9abb68288f6063113b1b868511e0431f5117b1
+Commit date 2026-12-11 20:58:38 +0530
+Subject Add Raon chat and inference profiler
+https://github.com/pjrenzov/accelerateinference.git
+100644 blob 358087d9b2f76d831bd15dfc5fadf4cda26417cf	vm/profiling/import_costs.py
+100644 blob ee5326e84ed7364ad1860e05494118d88180897e	vm/profiling/import_counters.py
+100644 blob fba094e73f7ed551d37a522ebbda726c4b1c6e78	vm/profiling/install.py
+100644 blob d49e9b4be240afef658411f56d9d66a1062c44a0	vm/profiling/raon_deep.py
+100644 blob c1b47362e3f266104d0e7a00eb75c10e1f6908b1	vm/profiling/raon_macro.py
+100644 blob 8e868496d9d062ec14f82ad8d0d07aa5c3d25986	vm/profiling/raon_profile.py

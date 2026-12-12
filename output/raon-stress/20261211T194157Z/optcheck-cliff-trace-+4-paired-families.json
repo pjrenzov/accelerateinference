@@ -1,0 +1,634 @@
+[
+  {
+    "step": "diagnostic-71c630cc69db4f2aa1ea81b7cc803bf9",
+    "batch": {
+      "running": 8,
+      "waiting": 0,
+      "kv": 0.0653061224489796,
+      "width": 8,
+      "tokens": 4067
+    },
+    "prefill_tokens": 4061,
+    "sum_us": 238327.31500000006,
+    "families": {
+      "Other kernels": 50165.513000000006,
+      "Other GEMM": 63012.10100000002,
+      "mHC": 13510.769999999997,
+      "Marlin dense": 3852.1690000000003,
+      "Recurrent attention": 23133.847,
+      "Marlin MoE": 78844.38800000002,
+      "Attention": 5808.527
+    },
+    "top": [
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 4, 8, 4, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        78844.38800000002
+      ],
+      [
+        "ampere_bf16_s16816gemm_bf16_128x256_ldg8_f2f_stages_64x3_nn",
+        48175.106000000014
+      ],
+      [
+        "chunk_kda_fwd_kernel_inter_solve_fused",
+        7690.016999999999
+      ],
+      [
+        "_mhc_site_mix",
+        7583.103999999998
+      ],
+      [
+        "void cutlass::Kernel2<cutlass_75_tensorop_bf16_s1688gemm_bf16_64x128_tn_align1>(cutlass_75_tensorop_bf16_s1688gemm_bf16_64x128_tn_align1::Params)",
+        7257.507999999999
+      ],
+      [
+        "_mhc_site_head_v2",
+        5927.666
+      ],
+      [
+        "void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<192, 128, 64, 8, false, false, cutlass::bfloat16_t, Flash_kernel_traits<192, 128, 64, 8, cutlass::bfloat16_t> >, false, true, false, false, false, true, false, false>(flash::Flash_fwd_params)",
+        5808.527
+      ],
+      [
+        "chunk_gla_fwd_kernel_o",
+        4856.437
+      ],
+      [
+        "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+        4767.958
+      ],
+      [
+        "_kda_front_conv_kernel",
+        4767.384
+      ],
+      [
+        "recompute_w_u_fwd_kernel",
+        4550.81
+      ],
+      [
+        "triton_poi_fused__to_copy_mul_sigmoid_slice_tanh_0",
+        4143.195000000001
+      ]
+    ]
+  },
+  {
+    "step": "diagnostic-bb0821f330a04ce5aae7788fe2995cea",
+    "batch": {
+      "running": 8,
+      "waiting": 0,
+      "kv": 0.07346938775510203,
+      "width": 8,
+      "tokens": 11
+    },
+    "prefill_tokens": 4,
+    "sum_us": 33016.672,
+    "families": {
+      "Other kernels": 10838.78399999999,
+      "Other GEMM": 12134.589,
+      "mHC": 490.9089999999999,
+      "Marlin dense": 3175.585000000002,
+      "Recurrent attention": 1762.3820000000005,
+      "Marlin MoE": 3647.1029999999996,
+      "Attention": 967.3199999999999
+    },
+    "top": [
+      [
+        "void cutlass::Kernel2<cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1>(cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1::Params)",
+        10866.788000000002
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        3647.1029999999996
+      ],
+      [
+        "void vllm::gather_and_maybe_dequant_cache_page<__nv_bfloat16, __nv_bfloat16, (vllm::Fp8KVCacheDataType)0, 576>(__nv_bfloat16 const*, __nv_bfloat16*, int const*, int const*, int, int, int, long, long, long, long, float const*, int const*)",
+        2592.041
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, false, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        2009.486
+      ],
+      [
+        "batch_memcpy_kernel",
+        1394.741
+      ],
+      [
+        "void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<192, 128, 64, 8, false, false, cutlass::bfloat16_t, Flash_kernel_traits<192, 128, 64, 8, cutlass::bfloat16_t> >, false, false, false, false, false, true, false, false>(flash::Flash_fwd_params)",
+        907.673
+      ],
+      [
+        "ampere_bf16_s16816gemm_bf16_128x128_ldg8_f2f_stages_32x5_tn",
+        846.329
+      ],
+      [
+        "void at::native::index_elementwise_kernel<128, 4, at::native::gpu_index_kernel<at::native::index_put_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_put_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1}>(long, at::native::gpu_index_kernel<at::native::index_put_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1}>(at::TensorIteratorBase&, c10::ArrayRef<long>, c10::ArrayRef<long>, at::native::index_put_kernel_impl<at::native::OpaqueType<4> >(at::TensorIterator&, c10::ArrayRef<long>, c10::ArrayRef<long>)::{lambda(char*, char const*, long)#1} const&, bool)::{lambda(int)#1})",
+        840.8870000000001
+      ],
+      [
+        "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+        836.155
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})",
+        597.693
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4>)",
+        521.4010000000002
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 2814749767106568l, 256, 1, 8, 8, true, 4, 2, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        510.043
+      ]
+    ]
+  },
+  {
+    "step": "diagnostic-e1537c05549f4d85904ea67ba7439459",
+    "batch": {
+      "running": 8,
+      "waiting": 0,
+      "kv": 0.07346938775510203,
+      "width": 8,
+      "tokens": 8
+    },
+    "prefill_tokens": 0,
+    "sum_us": 22853.941000000003,
+    "families": {
+      "Other kernels": 5227.033,
+      "Other GEMM": 10395.538,
+      "mHC": 468.925,
+      "Marlin dense": 3451.8810000000003,
+      "Recurrent attention": 536.825,
+      "Marlin MoE": 2773.7390000000005
+    },
+    "top": [
+      [
+        "void cutlass::Kernel2<cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1>(cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1::Params)",
+        10063.346
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        2773.7390000000005
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        1927.5089999999998
+      ],
+      [
+        "_fwd_grouped_kernel_stage1",
+        1345.3029999999999
+      ],
+      [
+        "_fwd_kernel_stage2",
+        1146.0369999999998
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        698.0760000000004
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 2814749767106568l, 256, 1, 8, 8, true, 4, 2, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        508.604
+      ],
+      [
+        "fused_recurrent_rda_packed_decode_kernel",
+        491.77099999999996
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        387.006
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 256, 1, 8, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        317.692
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4>)",
+        286.27400000000006
+      ],
+      [
+        "_mhc_site_head_v2",
+        278.72
+      ]
+    ]
+  },
+  {
+    "step": "diagnostic-2e6d247c8b2f4bc6b751c28cc72ff21d",
+    "batch": {
+      "running": 8,
+      "waiting": 0,
+      "kv": 0.06734693877551023,
+      "width": 8,
+      "tokens": 8
+    },
+    "prefill_tokens": 0,
+    "sum_us": 22777.956,
+    "families": {
+      "Other kernels": 5224.710000000002,
+      "Other GEMM": 10391.250999999998,
+      "mHC": 470.07800000000003,
+      "Marlin dense": 3320.8360000000002,
+      "Recurrent attention": 536.154,
+      "Marlin MoE": 2834.927
+    },
+    "top": [
+      [
+        "void cutlass::Kernel2<cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1>(cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1::Params)",
+        10059.094999999998
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        2834.927
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        1921.8090000000009
+      ],
+      [
+        "_fwd_grouped_kernel_stage1",
+        1344.153
+      ],
+      [
+        "_fwd_kernel_stage2",
+        1149.817
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        572.4749999999999
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 2814749767106568l, 256, 1, 8, 8, true, 4, 2, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        507.644
+      ],
+      [
+        "fused_recurrent_rda_packed_decode_kernel",
+        491.09999999999997
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        387.5499999999998
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 256, 1, 8, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        318.90799999999996
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4>)",
+        285.37499999999994
+      ],
+      [
+        "_mhc_site_head_v2",
+        279.29600000000005
+      ]
+    ]
+  },
+  {
+    "step": "diagnostic-0133d472f47b4c4ba78664557eed4312",
+    "batch": {
+      "running": 8,
+      "waiting": 0,
+      "kv": 0.06734693877551023,
+      "width": 8,
+      "tokens": 8
+    },
+    "prefill_tokens": 0,
+    "sum_us": 27369.594,
+    "families": {
+      "Other kernels": 6502.606000000001,
+      "Other GEMM": 12749.341999999999,
+      "mHC": 593.3979999999998,
+      "Marlin dense": 4005.334,
+      "Recurrent attention": 622.1099999999999,
+      "Marlin MoE": 2896.803999999999
+    },
+    "top": [
+      [
+        "void cutlass::Kernel2<cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1>(cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1::Params)",
+        12341.664999999999
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        2896.803999999999
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        2295.3669999999997
+      ],
+      [
+        "_fwd_grouped_kernel_stage1",
+        1718.4180000000001
+      ],
+      [
+        "_fwd_kernel_stage2",
+        1275.894
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        819.2860000000002
+      ],
+      [
+        "fused_recurrent_rda_packed_decode_kernel",
+        564.4749999999999
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 2814749767106568l, 256, 1, 8, 8, true, 4, 2, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        514.364
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        497.7910000000002
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 256, 1, 8, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        376.31700000000006
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4>)",
+        368.696
+      ],
+      [
+        "_mhc_site_head_v2",
+        359.455
+      ]
+    ]
+  },
+  {
+    "step": "diagnostic-775976f306b3462c8506efddbdb198ce",
+    "batch": {
+      "running": 8,
+      "waiting": 0,
+      "kv": 0.06734693877551023,
+      "width": 7,
+      "tokens": 7
+    },
+    "prefill_tokens": 0,
+    "sum_us": 27050.099999999988,
+    "families": {
+      "Other kernels": 6230.096999999998,
+      "Other GEMM": 12753.341999999997,
+      "mHC": 616.7970000000001,
+      "Marlin dense": 3849.319999999998,
+      "Recurrent attention": 564.1229999999999,
+      "Marlin MoE": 3036.420999999999
+    },
+    "top": [
+      [
+        "void cutlass::Kernel2<cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1>(cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1::Params)",
+        12344.255000000001
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        3036.420999999999
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        2307.8239999999996
+      ],
+      [
+        "_fwd_grouped_kernel_stage1",
+        1497.333
+      ],
+      [
+        "_fwd_kernel_stage2",
+        1207.1560000000002
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        651.7400000000001
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 2814749767106568l, 256, 1, 8, 8, true, 4, 2, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        514.876
+      ],
+      [
+        "fused_recurrent_rda_packed_decode_kernel",
+        505.94799999999987
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        498.26600000000036
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 256, 1, 8, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        374.88000000000005
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4>)",
+        368.5700000000001
+      ],
+      [
+        "_mhc_site_head_v2",
+        363.6470000000002
+      ]
+    ]
+  },
+  {
+    "step": "diagnostic-b116c848455c4d0c931ba1548dc8041b",
+    "batch": {
+      "running": 7,
+      "waiting": 0,
+      "kv": 0.0591836734693878,
+      "width": 4,
+      "tokens": 4
+    },
+    "prefill_tokens": 0,
+    "sum_us": 24772.083,
+    "families": {
+      "Other kernels": 5330.074000000002,
+      "Other GEMM": 12355.407,
+      "mHC": 540.5740000000003,
+      "Marlin dense": 3958.430999999998,
+      "Recurrent attention": 409.82200000000006,
+      "Marlin MoE": 2177.775
+    },
+    "top": [
+      [
+        "void cutlass::Kernel2<cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1>(cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1::Params)",
+        11953.14
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        2277.3919999999994
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        2177.775
+      ],
+      [
+        "_fwd_kernel_stage2",
+        1147.86
+      ],
+      [
+        "_fwd_grouped_kernel_stage1",
+        924.9839999999999
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        802.0699999999999
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 2814749767106568l, 256, 1, 8, 8, true, 4, 2, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        508.987
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        474.2129999999998
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 256, 1, 8, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        369.9820000000001
+      ],
+      [
+        "fused_recurrent_rda_packed_decode_kernel",
+        355.231
+      ],
+      [
+        "_mhc_site_head_v2",
+        318.42600000000016
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4>)",
+        275.647
+      ]
+    ]
+  },
+  {
+    "step": "diagnostic-6894b4de05394fbe80b54d6e525f7469",
+    "batch": {
+      "running": 4,
+      "waiting": 0,
+      "kv": 0.03469387755102038,
+      "width": 2,
+      "tokens": 2
+    },
+    "prefill_tokens": 0,
+    "sum_us": 23520.908000000003,
+    "families": {
+      "Other kernels": 4674.091999999998,
+      "Other GEMM": 12331.039000000006,
+      "mHC": 522.9409999999999,
+      "Marlin dense": 3919.4489999999987,
+      "Recurrent attention": 274.366,
+      "Marlin MoE": 1799.021
+    },
+    "top": [
+      [
+        "void cutlass::Kernel2<cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1>(cutlass_75_wmma_tensorop_bf16_s161616gemm_bf16_32x32_32x1_tn_align1::Params)",
+        11926.722
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        2252.902
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        1799.021
+      ],
+      [
+        "_fwd_kernel_stage2",
+        1066.808
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        793.6560000000001
+      ],
+      [
+        "_fwd_grouped_kernel_stage1",
+        510.42800000000005
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 2814749767106568l, 256, 1, 8, 8, true, 4, 2, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        506.268
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        424.795
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 256, 1, 8, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        366.623
+      ],
+      [
+        "_mhc_site_head_v2",
+        314.94300000000004
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsigned int, float, 4, 4>)",
+        238.71699999999996
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        236.545
+      ]
+    ]
+  },
+  {
+    "step": "diagnostic-c0fb2d2fa4b147a7b395bd25e87b3277",
+    "batch": {
+      "running": 2,
+      "waiting": 0,
+      "kv": 0.01836734693877551,
+      "width": 1,
+      "tokens": 1
+    },
+    "prefill_tokens": 0,
+    "sum_us": 10308.157,
+    "families": {
+      "Other kernels": 3707.251999999997,
+      "Other GEMM": 702.4169999999996,
+      "mHC": 528.061,
+      "Marlin dense": 3823.5580000000014,
+      "Recurrent attention": 201.759,
+      "Marlin MoE": 1345.1100000000004
+    },
+    "top": [
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        2301.201
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 4, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        744.313
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        650.1700000000001
+      ],
+      [
+        "_fwd_kernel_stage2",
+        601.7869999999999
+      ],
+      [
+        "void marlin_moe_wna16::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 128, 1, 8, 4, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int const*, int const*, int const*, float const*, int, bool, int, int, int, int, int*, bool, bool, bool)",
+        600.797
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 2814749767172868l, 1125899906909960l, 2814749767106568l, 256, 1, 8, 8, true, 4, 2, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        503.132
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+        426.6799999999999
+      ],
+      [
+        "void marlin::Marlin<1125899906909960l, 562949953487106l, 1125899906909960l, 2814749767172868l, 256, 1, 8, 8, true, 4, 1, false>(int4 const*, int4 const*, int4*, int4*, int4 const*, float const*, int4 const*, float const*, int4 const*, int const*, int, int, int, int, int, int*, bool, bool, bool, int)",
+        369.05500000000006
+      ],
+      [
+        "triton_poi_fused__to_copy_mul_sigmoid_slice_tanh_0",
+        337.5
+      ],
+      [
+        "_mhc_site_head_v2",
+        306.9080000000001
+      ],
+      [
+        "_fwd_grouped_kernel_stage1",
+        280.89200000000005
+      ],
+      [
+        "void dot_kernel<float, 128, 0, cublasDotParams<cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<float> > >(cublasDotParams<cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<float> >)",
+        235.07000000000002
+      ]
+    ]
+  }
+]

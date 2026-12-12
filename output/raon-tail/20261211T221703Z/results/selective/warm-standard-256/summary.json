@@ -1,0 +1,33 @@
+{
+  "tag": "warm-standard-256",
+  "image": "selective",
+  "context": 256,
+  "users": 1,
+  "mode": "private",
+  "output_limit": 8,
+  "deadline_s": 600,
+  "start": 1797028546.6417544,
+  "end": 1797028614.969219,
+  "completed": 1,
+  "first_seen": 1,
+  "within_1s": 0,
+  "errors": 0,
+  "timeouts": 0,
+  "p50": 68.28290438652039,
+  "p95": 68.28290438652039,
+  "p95_e2e": 68.32730436325073,
+  "dispatch_spread_ms": 0.03647804260253906,
+  "prompt_tokens": [
+    256
+  ],
+  "output_tokens": 8,
+  "server_prompt": 256.0,
+  "server_generated": 8.0,
+  "prefix_hits": 0.0,
+  "prefix_queries": 256.0,
+  "peak_wait": 0.0,
+  "peak_running": 0.0,
+  "peak_kv": 0.0,
+  "preemptions": 0.0,
+  "pass": false
+}

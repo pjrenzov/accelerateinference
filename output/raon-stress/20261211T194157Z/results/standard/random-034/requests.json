@@ -1,0 +1,56 @@
+[
+  {
+    "index": 0,
+    "id": "rpf83c771fbd95adf09e59c5b354e3ca62",
+    "sent": 1797021192.05724,
+    "first": 1797021192.4603562,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 6399,
+      "total_tokens": 6407,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797021192.8598766,
+    "text": "462 439 721 103 "
+  },
+  {
+    "index": 1,
+    "id": "rp13c2f44131d366583da0dbb6819aa479",
+    "sent": 1797021192.0574868,
+    "first": 1797021192.7673385,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 7889,
+      "total_tokens": 7897,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797021192.8845205,
+    "text": "462 439 721 103 "
+  },
+  {
+    "index": 2,
+    "id": "rp994f325da550890fbb7a11e32db69a98",
+    "sent": 1797021192.0577564,
+    "first": 1797021192.7630923,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 8603,
+      "total_tokens": 8611,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797021192.8783689,
+    "text": "462 439 721 103 "
+  }
+]

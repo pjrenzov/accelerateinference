@@ -1,0 +1,79 @@
+[
+  {
+    "index": 0,
+    "id": "rp0066cc7050a8952adad457653a855f48",
+    "sha256": "8d9c5812dfcd2b27abdd078a21fefe3b22f16d5360212716f06b4bab5e00e26a",
+    "target": 1072,
+    "max_tokens": 8
+  },
+  {
+    "index": 1,
+    "id": "rp466d7cbaaff9778108329df407110832",
+    "sha256": "da224bb08adb5a21e581750fbdb57d9c7f8185a79825d47de3103ebf4cd2a418",
+    "target": 1390,
+    "max_tokens": 8
+  },
+  {
+    "index": 2,
+    "id": "rpb2a6437a6de23182352383f261369021",
+    "sha256": "2e7f3baaf705774578a98f5cbd72b3114894f6bb7678febfa5242d8719406c86",
+    "target": 1312,
+    "max_tokens": 8
+  },
+  {
+    "index": 3,
+    "id": "rp6d42c1de3558a71506de68cef956fe6f",
+    "sha256": "01c432ae11a43c48baf154842091d6ac2675af2a59b293aa99264c8c3e806074",
+    "target": 504,
+    "max_tokens": 8
+  },
+  {
+    "index": 4,
+    "id": "rp2b144e66308b8de5b3182c38b94b53e3",
+    "sha256": "6c5f78fe9f7467d525ff31131c1dc32c1ea286a19e4d14410003e4bbca792b9a",
+    "target": 1728,
+    "max_tokens": 8
+  },
+  {
+    "index": 5,
+    "id": "rp059a5864dd0158f74176fd2b357e65a7",
+    "sha256": "cfd625862152d0e213fc882af039b5a3b75b547da4d3324a41f7941c2fc819b3",
+    "target": 1549,
+    "max_tokens": 8
+  },
+  {
+    "index": 6,
+    "id": "rp045e46cc61234cf66fd3a3699050adcd",
+    "sha256": "b8588cadbe02b23d55a7ba804719e8e7d120d2399475ae86b6e26bd428f42b9d",
+    "target": 1629,
+    "max_tokens": 8
+  },
+  {
+    "index": 7,
+    "id": "rpe3513109b84a60299293743d752b2363",
+    "sha256": "2edbc506980f525d5b04e805e6d16cdfd8b33bd5aafd3362dcc00399d8f1df84",
+    "target": 1394,
+    "max_tokens": 8
+  },
+  {
+    "index": 8,
+    "id": "rpe6a66950e199c04fdbd1dbdaf0272c16",
+    "sha256": "6d93c7afcb1a99dc6c4805d6474d9c49fc9718ba41aa95e3b673d68a04283938",
+    "target": 1646,
+    "max_tokens": 8
+  },
+  {
+    "index": 9,
+    "id": "rp15a77718dcab43d4544d593603d5bf34",
+    "sha256": "fd174c1758c26f1051201c2fb23df8d3075d83997e5438864ef027588e9d1c3c",
+    "target": 1332,
+    "max_tokens": 8
+  },
+  {
+    "index": 10,
+    "id": "rp82d6e963676b0eeded941c3fd2baa5fc",
+    "sha256": "584f588e4b4a052516f4701240e709f519cd8cbe655253ea3e0ce59e19d84bb6",
+    "target": 1394,
+    "max_tokens": 8
+  }
+]

@@ -1,0 +1,20 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon  23.04kB
+Step 1/4 : ARG BASE=raon-exp-prof:20261211
+Step 2/4 : FROM ${BASE}
+ ---> 0d2697995c9a
+Step 3/4 : COPY short-rda.patch source.sha256 /tmp/raon-tail/
+ ---> 2c50e43fe6df
+Step 4/4 : RUN cd "$(python -c 'import sysconfig; print(sysconfig.get_paths()["purelib"])')/vllm/models/raon1_mini" && sha256sum -c /tmp/raon-tail/source.sha256 && patch -p1 < /tmp/raon-tail/short-rda.patch
+ ---> Running in 0016a6e6bb33
+rda_recurrent.py: OK
+kda.py: OK
+patching file rda_recurrent.py
+patching file kda.py
+ ---> Removed intermediate container 0016a6e6bb33
+ ---> a3cb8691f34f
+Successfully built a3cb8691f34f
+Successfully tagged raon-tail-short-prof:probe1

@@ -1,0 +1,961 @@
+{
+  "arms": {
+    "plaincheck": {
+      "pooled": {
+        "n": 200,
+        "complete": 200,
+        "visible": 200,
+        "p50": 0.7903128862380981,
+        "p95": 1.0982959747314454,
+        "within_one_second": 120
+      },
+      "blocks": [
+        {
+          "n": 100,
+          "complete": 100,
+          "visible": 100,
+          "p50": 0.7866370677947998,
+          "p95": 1.0971128344535828,
+          "within_one_second": 60
+        },
+        {
+          "n": 100,
+          "complete": 100,
+          "visible": 100,
+          "p50": 0.7925028800964355,
+          "p95": 1.101251220703125,
+          "within_one_second": 60
+        }
+      ],
+      "bursts": {
+        "confirm-00": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7862939834594727,
+          "p95": 1.0951542615890504,
+          "within_one_second": 6
+        },
+        "confirm-01": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7849938869476318,
+          "p95": 1.0932075023651122,
+          "within_one_second": 6
+        },
+        "confirm-02": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7901607751846313,
+          "p95": 1.0972386002540588,
+          "within_one_second": 6
+        },
+        "confirm-03": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7853542566299438,
+          "p95": 1.0929922580718994,
+          "within_one_second": 6
+        },
+        "confirm-04": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7897690534591675,
+          "p95": 1.094931411743164,
+          "within_one_second": 6
+        },
+        "confirm-05": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7910259962081909,
+          "p95": 1.0978737592697143,
+          "within_one_second": 6
+        },
+        "confirm-06": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7869566679000854,
+          "p95": 1.0942607402801514,
+          "within_one_second": 6
+        },
+        "confirm-07": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7930902242660522,
+          "p95": 1.0978024363517762,
+          "within_one_second": 6
+        },
+        "confirm-08": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7840843200683594,
+          "p95": 1.0913594603538512,
+          "within_one_second": 6
+        },
+        "confirm-09": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7837963104248047,
+          "p95": 1.0923628568649293,
+          "within_one_second": 6
+        },
+        "confirm-10": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7904629707336426,
+          "p95": 1.0944586277008057,
+          "within_one_second": 6
+        },
+        "confirm-11": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7948955297470093,
+          "p95": 1.1003055810928344,
+          "within_one_second": 6
+        },
+        "confirm-12": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7926855087280273,
+          "p95": 1.0981575489044189,
+          "within_one_second": 6
+        },
+        "confirm-13": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7972712516784668,
+          "p95": 1.101530957221985,
+          "within_one_second": 6
+        },
+        "confirm-14": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7923033237457275,
+          "p95": 1.0988137364387511,
+          "within_one_second": 6
+        },
+        "confirm-15": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7896730899810791,
+          "p95": 1.0971279621124268,
+          "within_one_second": 6
+        },
+        "confirm-16": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7899137735366821,
+          "p95": 1.095447337627411,
+          "within_one_second": 6
+        },
+        "confirm-17": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7961450815200806,
+          "p95": 1.1030900955200196,
+          "within_one_second": 6
+        },
+        "confirm-18": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7981109619140625,
+          "p95": 1.1013835430145265,
+          "within_one_second": 6
+        },
+        "confirm-19": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7920917272567749,
+          "p95": 1.0971756815910338,
+          "within_one_second": 6
+        }
+      },
+      "passing_bursts": 0,
+      "statuses": {
+        "ok": 200
+      }
+    },
+    "randomprof": {
+      "pooled": {
+        "n": 200,
+        "complete": 200,
+        "visible": 200,
+        "p50": 0.8047776222229004,
+        "p95": 1.1139546990394593,
+        "within_one_second": 120
+      },
+      "blocks": [
+        {
+          "n": 100,
+          "complete": 100,
+          "visible": 100,
+          "p50": 0.8047776222229004,
+          "p95": 1.1152679562568664,
+          "within_one_second": 60
+        },
+        {
+          "n": 100,
+          "complete": 100,
+          "visible": 100,
+          "p50": 0.8046959638595581,
+          "p95": 1.1135534405708314,
+          "within_one_second": 60
+        }
+      ],
+      "bursts": {
+        "confirm-00": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8054803609848022,
+          "p95": 1.1154269099235534,
+          "within_one_second": 6
+        },
+        "confirm-01": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8032994270324707,
+          "p95": 1.1110575675964356,
+          "within_one_second": 6
+        },
+        "confirm-02": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8050575256347656,
+          "p95": 1.1155571699142457,
+          "within_one_second": 6
+        },
+        "confirm-03": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.7995972633361816,
+          "p95": 1.1107517719268798,
+          "within_one_second": 6
+        },
+        "confirm-04": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8025485277175903,
+          "p95": 1.1137649416923523,
+          "within_one_second": 6
+        },
+        "confirm-05": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8114712238311768,
+          "p95": 1.1109784603118897,
+          "within_one_second": 6
+        },
+        "confirm-06": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.804595947265625,
+          "p95": 1.1133931398391723,
+          "within_one_second": 6
+        },
+        "confirm-07": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8046250343322754,
+          "p95": 1.1127113938331603,
+          "within_one_second": 6
+        },
+        "confirm-08": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8046480417251587,
+          "p95": 1.1125843048095703,
+          "within_one_second": 6
+        },
+        "confirm-09": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8101822137832642,
+          "p95": 1.1203570365905762,
+          "within_one_second": 6
+        },
+        "confirm-10": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8040705919265747,
+          "p95": 1.1116025924682618,
+          "within_one_second": 6
+        },
+        "confirm-11": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8064562082290649,
+          "p95": 1.112382960319519,
+          "within_one_second": 6
+        },
+        "confirm-12": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8047345876693726,
+          "p95": 1.112019670009613,
+          "within_one_second": 6
+        },
+        "confirm-13": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8070422410964966,
+          "p95": 1.1122268080711364,
+          "within_one_second": 6
+        },
+        "confirm-14": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.809770941734314,
+          "p95": 1.115542471408844,
+          "within_one_second": 6
+        },
+        "confirm-15": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8022421598434448,
+          "p95": 1.1134182572364808,
+          "within_one_second": 6
+        },
+        "confirm-16": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8046470880508423,
+          "p95": 1.1114070653915404,
+          "within_one_second": 6
+        },
+        "confirm-17": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8051908016204834,
+          "p95": 1.115047001838684,
+          "within_one_second": 6
+        },
+        "confirm-18": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8037540912628174,
+          "p95": 1.1134962558746337,
+          "within_one_second": 6
+        },
+        "confirm-19": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.8023587465286255,
+          "p95": 1.1103958129882812,
+          "within_one_second": 6
+        }
+      },
+      "passing_bursts": 0,
+      "statuses": {
+        "ok": 200
+      }
+    },
+    "optcheck": {
+      "pooled": {
+        "n": 200,
+        "complete": 200,
+        "visible": 200,
+        "p50": 0.6775010824203491,
+        "p95": 0.9051079154014587,
+        "within_one_second": 200
+      },
+      "blocks": [
+        {
+          "n": 100,
+          "complete": 100,
+          "visible": 100,
+          "p50": 0.6773808002471924,
+          "p95": 0.905027961730957,
+          "within_one_second": 100
+        },
+        {
+          "n": 100,
+          "complete": 100,
+          "visible": 100,
+          "p50": 0.6775652170181274,
+          "p95": 0.9051222681999207,
+          "within_one_second": 100
+        }
+      ],
+      "bursts": {
+        "confirm-00": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6803839206695557,
+          "p95": 0.9059741497039795,
+          "within_one_second": 10
+        },
+        "confirm-01": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6789082288742065,
+          "p95": 0.9052192211151123,
+          "within_one_second": 10
+        },
+        "confirm-02": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6767040491104126,
+          "p95": 0.9023826837539672,
+          "within_one_second": 10
+        },
+        "confirm-03": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6780261993408203,
+          "p95": 0.9054266810417175,
+          "within_one_second": 10
+        },
+        "confirm-04": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6905747652053833,
+          "p95": 0.9038583993911743,
+          "within_one_second": 10
+        },
+        "confirm-05": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.674709677696228,
+          "p95": 0.9032392263412475,
+          "within_one_second": 10
+        },
+        "confirm-06": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.673020601272583,
+          "p95": 0.9012171387672424,
+          "within_one_second": 10
+        },
+        "confirm-07": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6716779470443726,
+          "p95": 0.9000620126724244,
+          "within_one_second": 10
+        },
+        "confirm-08": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6785969734191895,
+          "p95": 0.9016777634620666,
+          "within_one_second": 10
+        },
+        "confirm-09": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6739593744277954,
+          "p95": 0.9006361126899719,
+          "within_one_second": 10
+        },
+        "confirm-10": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6753941774368286,
+          "p95": 0.902423107624054,
+          "within_one_second": 10
+        },
+        "confirm-11": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6769667863845825,
+          "p95": 0.9036827325820923,
+          "within_one_second": 10
+        },
+        "confirm-12": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6764791011810303,
+          "p95": 0.903853714466095,
+          "within_one_second": 10
+        },
+        "confirm-13": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6791291236877441,
+          "p95": 0.9053200364112854,
+          "within_one_second": 10
+        },
+        "confirm-14": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6922875642776489,
+          "p95": 0.9035117149353027,
+          "within_one_second": 10
+        },
+        "confirm-15": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6781618595123291,
+          "p95": 0.9067485809326172,
+          "within_one_second": 10
+        },
+        "confirm-16": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.687636137008667,
+          "p95": 0.9080991506576538,
+          "within_one_second": 10
+        },
+        "confirm-17": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6812317371368408,
+          "p95": 0.9005159258842468,
+          "within_one_second": 10
+        },
+        "confirm-18": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6735879182815552,
+          "p95": 0.9025876641273498,
+          "within_one_second": 10
+        },
+        "confirm-19": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6767867803573608,
+          "p95": 0.9032006740570069,
+          "within_one_second": 10
+        }
+      },
+      "passing_bursts": 20,
+      "statuses": {
+        "ok": 200
+      }
+    },
+    "optbare": {
+      "pooled": {
+        "n": 200,
+        "complete": 200,
+        "visible": 200,
+        "p50": 0.6709963083267212,
+        "p95": 0.9012244939804077,
+        "within_one_second": 200
+      },
+      "blocks": [
+        {
+          "n": 100,
+          "complete": 100,
+          "visible": 100,
+          "p50": 0.6715928316116333,
+          "p95": 0.901430892944336,
+          "within_one_second": 100
+        },
+        {
+          "n": 100,
+          "complete": 100,
+          "visible": 100,
+          "p50": 0.6701515913009644,
+          "p95": 0.9007412791252136,
+          "within_one_second": 100
+        }
+      ],
+      "bursts": {
+        "confirm-00": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6690769195556641,
+          "p95": 0.899050521850586,
+          "within_one_second": 10
+        },
+        "confirm-01": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6696865558624268,
+          "p95": 0.8989167094230652,
+          "within_one_second": 10
+        },
+        "confirm-02": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.671013355255127,
+          "p95": 0.9010741710662842,
+          "within_one_second": 10
+        },
+        "confirm-03": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6721415519714355,
+          "p95": 0.8996662378311158,
+          "within_one_second": 10
+        },
+        "confirm-04": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6765822172164917,
+          "p95": 0.9016116261482239,
+          "within_one_second": 10
+        },
+        "confirm-05": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.67148756980896,
+          "p95": 0.9019211530685425,
+          "within_one_second": 10
+        },
+        "confirm-06": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6701756715774536,
+          "p95": 0.9013286113739014,
+          "within_one_second": 10
+        },
+        "confirm-07": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6716876029968262,
+          "p95": 0.9013205289840698,
+          "within_one_second": 10
+        },
+        "confirm-08": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6759623289108276,
+          "p95": 0.9006876468658447,
+          "within_one_second": 10
+        },
+        "confirm-09": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6745387315750122,
+          "p95": 0.9010882496833801,
+          "within_one_second": 10
+        },
+        "confirm-10": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6692259311676025,
+          "p95": 0.8980075478553772,
+          "within_one_second": 10
+        },
+        "confirm-11": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6709948778152466,
+          "p95": 0.8997812151908875,
+          "within_one_second": 10
+        },
+        "confirm-12": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6701682806015015,
+          "p95": 0.898935341835022,
+          "within_one_second": 10
+        },
+        "confirm-13": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6768473386764526,
+          "p95": 0.9075430274009705,
+          "within_one_second": 10
+        },
+        "confirm-14": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6748220920562744,
+          "p95": 0.9035184144973755,
+          "within_one_second": 10
+        },
+        "confirm-15": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6701420545578003,
+          "p95": 0.8991783261299133,
+          "within_one_second": 10
+        },
+        "confirm-16": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6717269420623779,
+          "p95": 0.9008455872535706,
+          "within_one_second": 10
+        },
+        "confirm-17": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6685307025909424,
+          "p95": 0.8996417164802551,
+          "within_one_second": 10
+        },
+        "confirm-18": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.6695390939712524,
+          "p95": 0.8972145915031433,
+          "within_one_second": 10
+        },
+        "confirm-19": {
+          "n": 10,
+          "complete": 10,
+          "visible": 10,
+          "p50": 0.668265700340271,
+          "p95": 0.8977160692214966,
+          "within_one_second": 10
+        }
+      },
+      "passing_bursts": 20,
+      "statuses": {
+        "ok": 200
+      }
+    }
+  },
+  "pairs": {
+    "randomprof": {
+      "ref": "plaincheck",
+      "n": 200,
+      "p95_change_s": 0.01565872430801396,
+      "paired_burst_bootstrap_95_ci": [
+        0.012385368347167969,
+        0.018015365600585802
+      ]
+    },
+    "optcheck": {
+      "ref": "plaincheck",
+      "n": 200,
+      "p95_change_s": -0.19318805932998662,
+      "paired_burst_bootstrap_95_ci": [
+        -0.19720302462577818,
+        -0.19159632951021202
+      ]
+    },
+    "optbare": {
+      "ref": "plaincheck",
+      "n": 200,
+      "p95_change_s": -0.19707148075103764,
+      "paired_burst_bootstrap_95_ci": [
+        -0.20006903618574137,
+        -0.195867022573948
+      ]
+    }
+  },
+  "quality": {
+    "randomprof": {
+      "n": 40,
+      "exact": 30,
+      "first_tokens": 39,
+      "positions": 1280,
+      "matching_positions": 1238,
+      "matched_prefix_logprob_max": 1.2065223455429077,
+      "examples": [
+        [
+          [
+            "quality-00",
+            5
+          ],
+          "778 446 141 392 855 969 562 120<|im_end|><|im_end|><|im_end|>-1.0<|im_end|>\n<|im_end|>-1.0<|im_end|><|im_end|>-",
+          "The first eight readings are:\n\n778, 446, 141, 392, 855, 969, 562, 120<|im_end|><|im_end|><|im_end|><think></think>"
+        ],
+        [
+          [
+            "quality-00",
+            6
+          ],
+          "The first eight readings are:\n\n721, 630, 507, 678, 528, 568, 650, 557<|im_end|><|im_end|><|im_end|>\n<|im_end|>",
+          "The first eight readings are:\n\n721, 630, 507, 678, 528, 568, 650, 557<|im_end|><|im_end|><|im_end|><think></think>"
+        ],
+        [
+          [
+            "quality-01",
+            4
+          ],
+          "The first eight readings are:\n\n998, 544, 156, 150, 306, 540, 292, 754<|im_end|><|im_end|><|im_end|>\n<|im_end|>",
+          "The first eight readings are:\n\n998, 544, 156, 150, 306, 540, 292, 754<|im_end|><|im_end|><|im_end|><think></think>"
+        ],
+        [
+          [
+            "quality-01",
+            8
+          ],
+          "The first eight readings are:\n\n647, 159, 104, 706, 873, 615, 417, 845<|im_end|><|im_end|><|im_end|><think></think>",
+          "The first eight readings are:\n\n647, 159, 104, 706, 873, 615, 417, 845<|im_end|><|im_end|><|im_end|>-response"
+        ],
+        [
+          [
+            "quality-01",
+            9
+          ],
+          "The first eight readings are:\n\n751, 524, 662, 691, 706, 556, 745, 801<|im_end|><|im_end|><|im_end|>\n\nRepeat",
+          "The first eight readings are:\n\n751, 524, 662, 691, 706, 556, 745, 801<|im_end|><|im_end|><|im_end|>\n\nFirst"
+        ]
+      ]
+    },
+    "optcheck": {
+      "n": 40,
+      "exact": 31,
+      "first_tokens": 39,
+      "positions": 1280,
+      "matching_positions": 1218,
+      "matched_prefix_logprob_max": 1.1370817422866821,
+      "examples": [
+        [
+          [
+            "quality-00",
+            5
+          ],
+          "778 446 141 392 855 969 562 120<|im_end|><|im_end|><|im_end|>-1.0<|im_end|>\n<|im_end|>-1.0<|im_end|><|im_end|>-",
+          "The first eight readings are:\n\n778, 446, 141, 392, 855, 969, 562, 120<|im_end|><|im_end|><|im_end|><|im_end|>\n"
+        ],
+        [
+          [
+            "quality-00",
+            7
+          ],
+          "The first eight readings are:\n\n**401 868 640 344 734 390 309 937 442**<|im_end|><|im_end|><think></think>\n\nThe first eight readings",
+          "The first eight readings are:\n\n401, 868, 640, 344, 734, 390, 309, 937<|im_end|><|im_end|><|im_end|><think></think>"
+        ],
+        [
+          [
+            "quality-01",
+            0
+          ],
+          "The first eight readings are:\n\n722, 794, 992, 406, 467, 801, 319, 877<|im_end|><|im_end|><|im_end|>\n</think>",
+          "The first eight readings are:\n\n722, 794, 992, 406, 467, 801, 319, 877<|im_end|><|im_end|><|im_end|><|im_end|><think>"
+        ],
+        [
+          [
+            "quality-01",
+            4
+          ],
+          "The first eight readings are:\n\n998, 544, 156, 150, 306, 540, 292, 754<|im_end|><|im_end|><|im_end|>\n<|im_end|>",
+          "The first eight readings are:\n\n998, 544, 156, 150, 306, 540, 292, 754<|im_end|><|im_end|><|im_end|><think></think>"
+        ],
+        [
+          [
+            "quality-02",
+            2
+          ],
+          "The first eight readings are:\n\n872, 872, 627, 795, 530, 396, 949, 378<|im_end|><|im_end|><|im_end|><think></think>",
+          "The first eight readings are:\n\n872, 872, 627, 795, 530, 396, 949, 378<|im_end|><|im_end|><|im_end|>\n</think>"
+        ]
+      ]
+    },
+    "optbare": {
+      "n": 40,
+      "exact": 25,
+      "first_tokens": 39,
+      "positions": 1280,
+      "matching_positions": 1131,
+      "matched_prefix_logprob_max": 0.3049006462097168,
+      "examples": [
+        [
+          [
+            "quality-00",
+            5
+          ],
+          "778 446 141 392 855 969 562 120<|im_end|><|im_end|><|im_end|>-1.0<|im_end|>\n<|im_end|>-1.0<|im_end|><|im_end|>-",
+          "The first eight readings are:\n\n778, 446, 141, 392, 855, 969, 562, 120<|im_end|><|im_end|><|im_end|><think></think>"
+        ],
+        [
+          [
+            "quality-00",
+            6
+          ],
+          "The first eight readings are:\n\n721, 630, 507, 678, 528, 568, 650, 557<|im_end|><|im_end|><|im_end|>\n<|im_end|>",
+          "The first eight readings are:\n\n721, 630, 507, 678, 528, 568, 650, 557<|im_end|><|im_end|><|im_end|><think></think>"
+        ],
+        [
+          [
+            "quality-00",
+            8
+          ],
+          "The first eight readings are:\n\n101, 330, 583, 578, 399, 503, 498, 616<|im_end|><|im_end|><|im_end|>\n</think>",
+          "The first eight readings are:\n\n**101, 330, 583, 578, 399, 503, 498, 616**<|im_end|><|im_end|><|im_end|>"
+        ],
+        [
+          [
+            "quality-01",
+            3
+          ],
+          "The first eight readings are:\n\n**578, 866, 201, 864, 785, 797, 163, 719**<|im_end|><|im_end|><|im_end|>",
+          "The first eight readings are:\n\n578, 866, 201, 864, 785, 797, 163, 719<|im_end|><|im_end|><|im_end|></think>\n\n"
+        ],
+        [
+          [
+            "quality-01",
+            4
+          ],
+          "The first eight readings are:\n\n998, 544, 156, 150, 306, 540, 292, 754<|im_end|><|im_end|><|im_end|>\n<|im_end|>",
+          "The first eight readings are:\n\n998, 544, 156, 150, 306, 540, 292, 754<|im_end|><|im_end|><|im_end|><think></think>"
+        ]
+      ]
+    }
+  }
+}

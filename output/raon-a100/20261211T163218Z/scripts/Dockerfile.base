@@ -1,0 +1,6 @@
+FROM ubuntu:22.04
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends build-essential libnuma1 libgomp1 ca-certificates ninja-build && rm -rf /var/lib/apt/lists/*
+COPY python/ /home/admin2/.local/share/uv/python/
+COPY runtime/ /home/admin2/raon-vllm/runtime/
+ENV HOME=/home/admin2 CUDA_HOME=/home/admin2/raon-vllm/runtime/lib/python3.12/site-packages/nvidia/cu13 PATH=/home/admin2/raon-vllm/runtime/bin:/home/admin2/raon-vllm/runtime/lib/python3.12/site-packages/nvidia/cu13/bin:/usr/local/bin:/usr/bin:/bin
+WORKDIR /home/admin2/raon-vllm

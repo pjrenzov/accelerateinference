@@ -1,0 +1,30 @@
+[
+  {
+    "index": 0,
+    "id": "rp3241ae5ee0ee5a57b1e2e9ad13c38717",
+    "sha256": "1b652aa2919d1d69090caece40a50356a17875744198fb8202c358b79165192f",
+    "target": 2048,
+    "max_tokens": 8
+  },
+  {
+    "index": 1,
+    "id": "rp060bb3fcc668ca0632051452e2d93d0f",
+    "sha256": "39aed324385f543a06c15004de1eed30390e32cafaa9360868f21636285d6a99",
+    "target": 2048,
+    "max_tokens": 8
+  },
+  {
+    "index": 2,
+    "id": "rp1194ea516d9b232a6537c6579fec6c87",
+    "sha256": "dd58e11984308455b59d7b23334b1455f0c3822679532fa967baf57b1822434f",
+    "target": 2048,
+    "max_tokens": 8
+  },
+  {
+    "index": 3,
+    "id": "rpdc617bf3644a8b246aeda97ea881cf17",
+    "sha256": "3da96c6904ec112bbde80de958a89656915559f4cd19ce58ac60fc4d286aed31",
+    "target": 2048,
+    "max_tokens": 8
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "quality-edge-": {
+    "requests": 80,
+    "exact_32_token_string": 62,
+    "exact_text_through_first_stop": 75,
+    "same_first_eight_readings": 80,
+    "comparable_logprobs": 2401,
+    "mean_abs_logprob_delta": 0.00873593221335938,
+    "p95_abs_logprob_delta": 0.05193734169006348
+  },
+  "quality-cache-": {
+    "requests": 3,
+    "exact_32_token_string": 1,
+    "exact_text_through_first_stop": 2,
+    "same_first_eight_readings": 3,
+    "comparable_logprobs": 62,
+    "mean_abs_logprob_delta": 0.015536153428261316,
+    "p95_abs_logprob_delta": 0.09533420875668526
+  },
+  "cache-tail-hit-": {
+    "requests": 3,
+    "exact_32_token_string": 1,
+    "exact_text_through_first_stop": 3,
+    "same_first_eight_readings": 3,
+    "comparable_logprobs": 92,
+    "mean_abs_logprob_delta": 0.00572608214144032,
+    "p95_abs_logprob_delta": 0.042949612438678744
+  }
+}

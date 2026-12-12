@@ -1,0 +1,9 @@
+active
+enabled
+inactive
+NEXT LEFT LAST PASSED UNIT ACTIVATES
+
+0 timers listed.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       194G   96G   99G  50% /
+Fri Dec 11 21:43:53 UTC 2026

@@ -1,0 +1,33 @@
+{
+  "tag": "prime-random-037",
+  "image": "standard",
+  "context": 6909,
+  "users": 1,
+  "mode": "prime",
+  "output_limit": 2,
+  "deadline_s": 240,
+  "start": 1797021200.5084176,
+  "end": 1797021201.0903952,
+  "completed": 1,
+  "first_seen": 1,
+  "within_1s": 1,
+  "errors": 0,
+  "timeouts": 0,
+  "p50": 0.5797646045684814,
+  "p95": 0.5797646045684814,
+  "p95_e2e": 0.5818653106689453,
+  "dispatch_spread_ms": 0.025272369384765625,
+  "prompt_tokens": [
+    6909
+  ],
+  "output_tokens": 2,
+  "server_prompt": 6909.0,
+  "server_generated": 2.0,
+  "prefix_hits": 0.0,
+  "prefix_queries": 6909.0,
+  "peak_wait": 0.0,
+  "peak_running": 0.0,
+  "peak_kv": 0.0,
+  "preemptions": 0.0,
+  "pass": true
+}

@@ -1,0 +1,32 @@
+docker None
+podman None
+nerdctl None
+ctr None
+nvidia-ctk /usr/bin/nvidia-ctk
+nvidia-container-runtime /usr/bin/nvidia-container-runtime
+skopeo None
+debootstrap None
+uid=1002(admin2) gid=1003(admin2) groups=1003(admin2),4(adm),20(dialout),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),118(netdev),119(lxd),1000(ubuntu),1001(google-sudoers) MainPID=579
+ExecMainStartTimestamp=Fri 2026-12-11 16:25:01 UTC
+WorkingDirectory=/home/admin2/raon-vllm
+User=admin2
+ActiveState=active
+FragmentPath=/etc/systemd/system/raon-vllm.service
+UnitFileState=enabled
+argv ['/home/admin2/raon-vllm/runtime/bin/python', '/home/admin2/raon-vllm/runtime/bin/vllm', 'serve', '/home/admin2/raon-vllm/Raon-1-mini-nvfp4', '--tokenizer', '/home/admin2/raon-vllm/Raon-1-mini', '--served-model-name', 'Raon-1-mini', '--host', '127.0.0.1', '--port', '8000', '--max-model-len', '250000', '--max-num-seqs', '2', '--max-num-batched-tokens', '1024', '--gpu-memory-utilization', '0.9', '--enforce-eager', '--reasoning-parser', 'raon_1']
+/home/admin2 [('.nv', True), ('.cargo', True), ('.bash_logout', False), ('.triton', True), ('raon-q8', True), ('.bashrc', False), ('.cache', True), ('raon-vllm', True), ('.humming', True), ('raon-opt', True), ('luminal-test', True), ('raon-opt-build-vm.sh', False), ('.ssh', True), ('.config', True), ('.profile', False), ('.tilelang', True), ('.local', True), ('.bash_history', False), ('.rustup', True)]
+/home/admin2/raon-vllm [('fork', True), ('profiling.sqlite', False), ('nvfp4-manifest.json', False), ('vercel-link', True), ('smoke.py', False), ('profiling-release.WmKx4s', True), ('install.log', False), ('runtime', True), ('server.env', False), ('profiling-release.3bmOYO', True), ('tools', True), ('Raon-1-mini-nvfp4', True), ('uv-install.sh', False), ('._profiling', False), ('raon-vllm.service', False), ('manifest.json', False), ('profiling', True), ('profiling.sqlite-shm', False), ('profiling-release.SniPjt', True), ('fork-tree.json', False), ('Raon-1-mini', True), ('profiling.sqlite-wal', False)]
+/opt []
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy Filesystem      Size  Used Avail Use% Mounted on
+tmpfs            42G  4.0K   42G   1% /dev/shm 0

@@ -1,0 +1,33 @@
+{
+  "tag": "prime-cache-2",
+  "image": "graph",
+  "context": 3500,
+  "users": 1,
+  "mode": "private",
+  "output_limit": 8,
+  "deadline_s": 75,
+  "start": 1797028325.0217927,
+  "end": 1797028325.3949378,
+  "completed": 1,
+  "first_seen": 1,
+  "within_1s": 1,
+  "errors": 0,
+  "timeouts": 0,
+  "p50": 0.3279683589935303,
+  "p95": 0.3279683589935303,
+  "p95_e2e": 0.3730323314666748,
+  "dispatch_spread_ms": 0.026702880859375,
+  "prompt_tokens": [
+    3500
+  ],
+  "output_tokens": 8,
+  "server_prompt": 3500.0,
+  "server_generated": 8.0,
+  "prefix_hits": 0.0,
+  "prefix_queries": 3500.0,
+  "peak_wait": 0.0,
+  "peak_running": 0.0,
+  "peak_kv": 0.0,
+  "preemptions": 0.0,
+  "pass": true
+}

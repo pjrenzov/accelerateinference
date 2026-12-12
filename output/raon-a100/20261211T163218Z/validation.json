@@ -1,0 +1,27 @@
+{
+  "stages": 49,
+  "arrivals_by_image": {
+    "baseline": 816,
+    "mitigation": 280,
+    "profile": 816,
+    "smoke-base": 1,
+    "smoke-prof": 2
+  },
+  "metrics_status": {
+    "200": 15727
+  },
+  "captures": {
+    "profile": [
+      1750,
+      1287
+    ],
+    "mitigation": [],
+    "smoke-prof": [
+      1454,
+      1230
+    ]
+  },
+  "restored_model": [
+    "Raon-1-mini"
+  ]
+}

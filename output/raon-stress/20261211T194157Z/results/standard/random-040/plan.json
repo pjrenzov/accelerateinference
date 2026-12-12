@@ -1,0 +1,16 @@
+[
+  {
+    "index": 0,
+    "id": "rp5b14b61a3367a517b7c31a0235a78bda",
+    "sha256": "62bd64b5611f04232a03179e210af3f3e027707f15a357d168036c4c7bbcdfaa",
+    "target": 502,
+    "max_tokens": 8
+  },
+  {
+    "index": 1,
+    "id": "rp7a1d9a5aaa77ce95617459ce6624685c",
+    "sha256": "c5f7f39d824237b6f7f406eb2b39296cf322a160215311daaf185499cfef2aae",
+    "target": 372,
+    "max_tokens": 8
+  }
+]

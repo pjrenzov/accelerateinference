@@ -1,0 +1,20 @@
+[
+  {
+    "index": 0,
+    "id": "rp0b86de834a461d772c8be12fafea3c57",
+    "sent": 1797030065.2293832,
+    "first": 1797030065.5578744,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 3500,
+      "total_tokens": 3508,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797030065.60288,
+    "text": "213 354 927 243 "
+  }
+]

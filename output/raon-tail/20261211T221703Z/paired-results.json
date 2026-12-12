@@ -1,0 +1,29 @@
+{
+  "plaincheck": {
+    "pooled_first5_s": 1.0801350355148316,
+    "pooled_full_s": 1.0801350355148316,
+    "burst_min_s": 1.0731112360954285,
+    "burst_max_s": 1.0789469242095948
+  },
+  "optbare": {
+    "pooled_first5_s": 0.9131577372550964,
+    "pooled_full_s": 0.9131577372550964,
+    "burst_min_s": 0.907669746875763,
+    "burst_max_s": 0.9172928214073182
+  },
+  "stockplain": {
+    "pooled_first5_s": 1.076683759689331,
+    "pooled_full_s": 1.079512858390808,
+    "burst_min_s": 1.067427670955658,
+    "burst_max_s": 1.091292381286621
+  },
+  "finalplain": {
+    "pooled_first5_s": 0.9410576581954956,
+    "pooled_full_s": 0.9396987915039062,
+    "burst_min_s": 0.9274942398071289,
+    "burst_max_s": 0.9336148977279662,
+    "paired_p95_gain_mean_s": 0.14559267163276676,
+    "paired_min_s": 0.13397538661956798,
+    "paired_max_s": 0.16201047897338872
+  }
+}

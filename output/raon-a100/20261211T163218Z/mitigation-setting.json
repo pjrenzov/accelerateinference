@@ -1,0 +1,1 @@
+{"image":"mitigation","flag":"--max-num-seqs","before":2,"after":4,"selected_from":"Both 0.3125 requests/s profiler repeats reported 46 slot deferrals, zero cache deferrals and zero preemptions. All 2621 waiting batches had two running requests. Peak allocated KV-block use was 0.793%."}

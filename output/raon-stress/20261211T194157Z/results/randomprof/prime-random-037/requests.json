@@ -1,0 +1,20 @@
+[
+  {
+    "index": 0,
+    "id": "rpaa2bce89598a449eeec9491b60ed38f7",
+    "sent": 1797022382.543074,
+    "first": 1797022383.1315415,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 6909,
+      "total_tokens": 6911,
+      "completion_tokens": 2,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022383.133527,
+    "text": "182 "
+  }
+]

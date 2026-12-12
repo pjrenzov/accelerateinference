@@ -1,0 +1,33 @@
+{
+  "tag": "width-41-1",
+  "image": "stockplain",
+  "context": 256,
+  "users": 41,
+  "mode": "private",
+  "output_limit": 16,
+  "deadline_s": 180,
+  "start": 1797029188.622831,
+  "end": 1797029189.8966439,
+  "completed": 41,
+  "first_seen": 41,
+  "within_1s": 41,
+  "errors": 0,
+  "timeouts": 0,
+  "p50": 0.8755850791931152,
+  "p95": 0.937410831451416,
+  "p95_e2e": 1.273155689239502,
+  "dispatch_spread_ms": 6.370306015014648,
+  "prompt_tokens": [
+    256
+  ],
+  "output_tokens": 656,
+  "server_prompt": 10496.0,
+  "server_generated": 656.0,
+  "prefix_hits": 0.0,
+  "prefix_queries": 10496.0,
+  "peak_wait": 0.0,
+  "peak_running": 41.0,
+  "peak_kv": 0.2451420029895366,
+  "preemptions": 0.0,
+  "pass": true
+}

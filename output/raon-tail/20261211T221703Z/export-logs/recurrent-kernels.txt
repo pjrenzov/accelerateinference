@@ -1,0 +1,9 @@
+4067 4061 301.3 {'Marlin dense': 113.2, 'Marlin MoE': 84.2, 'Other kernels': 51.8, 'Recurrent attention': 23.1}
+11 4 31.9 {'Other GEMM': 12.1, 'Other kernels': 9.4, 'Marlin MoE': 5.0, 'Marlin dense': 3.4}
+8 0 23.6 {'Other GEMM': 10.4, 'Other kernels': 6.2, 'Marlin dense': 3.0, 'Marlin MoE': 3.0}
+8 0 23.7 {'Other GEMM': 10.4, 'Other kernels': 6.2, 'Marlin dense': 3.1, 'Marlin MoE': 3.1}
+8 0 23.4 {'Other GEMM': 10.4, 'Other kernels': 6.2, 'Marlin dense': 3.1, 'Marlin MoE': 2.7}
+7 0 23.3 {'Other GEMM': 10.4, 'Other kernels': 6.0, 'Marlin dense': 3.1, 'Marlin MoE': 2.9}
+4 0 20.8 {'Other GEMM': 10.0, 'Other kernels': 5.0, 'Marlin dense': 3.1, 'Marlin MoE': 2.0}
+2 0 19.4 {'Other GEMM': 10.0, 'Other kernels': 4.1, 'Marlin dense': 3.1, 'Marlin MoE': 1.5}
+1 0 8.5 {'Other kernels': 3.1, 'Marlin dense': 3.0, 'Marlin MoE': 1.2, 'Other GEMM': 0.6}

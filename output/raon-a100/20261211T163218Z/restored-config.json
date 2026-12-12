@@ -1,0 +1,8 @@
+{
+  "argv_sha256": "1b87cc2b815497105d20e2032016b8cdb87983936b2698c80a361f797d159d17",
+  "max_num_seqs": "2",
+  "max_batched_tokens": "1024",
+  "port": "8000",
+  "unit_sha256": "a847f562ed5ee44841a6562c2abf9d9edb2da01661066e4d8037c878da3e9673",
+  "matches_initial_argv": true
+}

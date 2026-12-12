@@ -1,0 +1,5 @@
+FROM raon-exp-base:20261211
+COPY profiler /tmp/raon-adapter
+RUN python /tmp/raon-adapter/install.py
+# Add wall-clock bounds to each completed Kineto capture, for the client timeline.
+RUN python -c "import pathlib,sysconfig; p=pathlib.Path(sysconfig.get_paths()['purelib'])/'raon_deep.py'; s=p.read_text(); assert s.count('profiler.start()')==1 and s.count('profiler.stop()')==1 and s.count('rows=rows)')==1; p.write_text(s.replace('import tempfile','import tempfile, time').replace('profiler.start()', 'profiler.start()\\n        capture_start=time.time()').replace('profiler.stop()', 'profiler.stop()\\n            capture_end=time.time()').replace('rows=rows)', 'rows=rows, capture_start=capture_start, capture_end=capture_end)'))"

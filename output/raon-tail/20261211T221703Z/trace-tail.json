@@ -1,0 +1,70 @@
+{
+  "reference": {
+    "step": "diagnostic-b2b19d560f3143a0aa58dad14fb312b0",
+    "tokens": 11,
+    "prefill_tokens": 4,
+    "activity_counts": {
+      "gpu_memcpy": 52,
+      "kernel": 1677
+    },
+    "traced_span_ms": 245.8868994140625,
+    "union_activity_ms": 32.94898828125,
+    "traced_uncovered_ms": 212.9379111328125,
+    "named_kernel_sum_ms": 32.85648100000002,
+    "marlin_dense_ms": 3.1690310000000004,
+    "marlin_moe_ms": 3.4665640000000004,
+    "short_scan_kernels": 0,
+    "short_scan_total_ms": 0.0
+  },
+  "graph": {
+    "step": "diagnostic-816dd1420e6b46cf82969c73b21acee2",
+    "tokens": 11,
+    "prefill_tokens": 4,
+    "activity_counts": {
+      "gpu_memcpy": 52,
+      "kernel": 1595
+    },
+    "traced_span_ms": 104.151984375,
+    "union_activity_ms": 32.2818544921875,
+    "traced_uncovered_ms": 71.8701298828125,
+    "named_kernel_sum_ms": 34.70756600000002,
+    "marlin_dense_ms": 3.258339000000001,
+    "marlin_moe_ms": 4.938706000000001,
+    "short_scan_kernels": 0,
+    "short_scan_total_ms": 0.0
+  },
+  "selective": {
+    "step": "diagnostic-de548d94b4f24d17a70f1e2af1cf8835",
+    "tokens": 11,
+    "prefill_tokens": 4,
+    "activity_counts": {
+      "gpu_memcpy": 52,
+      "kernel": 1595
+    },
+    "traced_span_ms": 104.145962890625,
+    "union_activity_ms": 32.0940146484375,
+    "traced_uncovered_ms": 72.0519482421875,
+    "named_kernel_sum_ms": 34.34190400000001,
+    "marlin_dense_ms": 3.2462790000000012,
+    "marlin_moe_ms": 4.746094,
+    "short_scan_kernels": 0,
+    "short_scan_total_ms": 0.0
+  },
+  "recurrent": {
+    "step": "diagnostic-843dc6b126a94f6cbb653e5d9b90ed2c",
+    "tokens": 11,
+    "prefill_tokens": 4,
+    "activity_counts": {
+      "gpu_memcpy": 50,
+      "kernel": 1384
+    },
+    "traced_span_ms": 82.4308994140625,
+    "union_activity_ms": 29.2735263671875,
+    "traced_uncovered_ms": 53.157373046875,
+    "named_kernel_sum_ms": 31.91189600000002,
+    "marlin_dense_ms": 3.404447000000001,
+    "marlin_moe_ms": 4.956973999999998,
+    "short_scan_kernels": 18,
+    "short_scan_total_ms": 0.589178
+  }
+}

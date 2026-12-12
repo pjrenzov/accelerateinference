@@ -1,0 +1,20 @@
+[
+  {
+    "index": 0,
+    "id": "rp85e5ada5ae130e0ea264a309250b2f74",
+    "sent": 1797020806.0450637,
+    "first": 1797020806.4219267,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 4498,
+      "total_tokens": 4500,
+      "completion_tokens": 2,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797020806.4254904,
+    "text": "The first eight"
+  }
+]

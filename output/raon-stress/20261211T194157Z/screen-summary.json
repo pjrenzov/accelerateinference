@@ -1,0 +1,40 @@
+{
+  "standard": {
+    "trials": 50,
+    "requests": 1839,
+    "completed": 1047,
+    "timeouts": 792,
+    "errors": 0,
+    "passing": 16,
+    "peak_queue": 237.0,
+    "peak_kv": 0.2869955156950673,
+    "preemptions": 0.0,
+    "prefix_hits": 2286080.0
+  },
+  "randomprof": {
+    "trials": 50,
+    "requests": 1839,
+    "completed": 1050,
+    "timeouts": 789,
+    "errors": 0,
+    "passing": 16,
+    "peak_queue": 236.0,
+    "peak_kv": 0.27462686567164174,
+    "preemptions": 0.0,
+    "prefix_hits": 2288512.0
+  },
+  "matched_complete_bursts": {
+    "n": 40,
+    "median_percent_change": 1.2749968612493445,
+    "q25_q75": [
+      1.0171812969594574,
+      1.760699135278554
+    ]
+  },
+  "domain": {
+    "min_users": 1,
+    "max_users": 248,
+    "min_tokens": 264,
+    "max_tokens": 99915
+  }
+}

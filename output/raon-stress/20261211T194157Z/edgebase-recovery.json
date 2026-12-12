@@ -1,0 +1,41 @@
+{
+  "probes": [
+    {
+      "n": 0,
+      "p95": 0.747087824344635,
+      "passed": true,
+      "start_after_last_overload_response_s": 1.6853721141815186,
+      "all_responses_finished_s": 2.5435099601745605
+    },
+    {
+      "n": 1,
+      "p95": 0.7434675693511963,
+      "passed": true,
+      "start_after_last_overload_response_s": 3.799396276473999,
+      "all_responses_finished_s": 4.725569248199463
+    },
+    {
+      "n": 2,
+      "p95": 0.7497254252433777,
+      "passed": true,
+      "start_after_last_overload_response_s": 5.982025146484375,
+      "all_responses_finished_s": 6.8430495262146
+    },
+    {
+      "n": 3,
+      "p95": 0.7436676025390625,
+      "passed": true,
+      "start_after_last_overload_response_s": 8.098665952682495,
+      "all_responses_finished_s": 8.953630685806274
+    },
+    {
+      "n": 4,
+      "p95": 0.7457069396972656,
+      "passed": true,
+      "start_after_last_overload_response_s": 10.209618330001831,
+      "all_responses_finished_s": 11.066581964492798
+    }
+  ],
+  "heavy_completed": 16,
+  "heavy_timeouts": 108
+}

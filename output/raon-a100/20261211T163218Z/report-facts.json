@@ -1,0 +1,73 @@
+{
+  "intro": "The provisional demo target was a client p95 of one second. The baseline passed twice at 0.28125 requests/s and failed twice at 0.3125. The profiler passed twice at 0.28125 and failed twice at 0.3125.",
+  "table": [
+    [
+      "Baseline",
+      "0.28125",
+      "96",
+      "0.349 / 0.361",
+      "0.276",
+      "0.0%"
+    ],
+    [
+      "Profiler",
+      "0.28125",
+      "96",
+      "0.335 / 0.343",
+      "0.276",
+      "0.0%"
+    ],
+    [
+      "Baseline",
+      "0.3125",
+      "96",
+      "13.832 / 13.410",
+      "0.280",
+      "0.0%"
+    ],
+    [
+      "Profiler",
+      "0.3125",
+      "96",
+      "12.933 / 11.481",
+      "0.283",
+      "0.0%"
+    ]
+  ],
+  "p1": [
+    "At 0.25 requests/s with capture off, p95 first-content latency changed +0.29% and completed throughput changed -0.03%. Both changes were within their repeat spreads (1.58% and 0.06%). Median end-to-end latency changed -0.88% in these ordered runs.",
+    "The two images used the same cached model and tokenizer, port, flags, input schedule and A100. Short requests generated 64 tokens. The table reports tested rates. Each 48-arrival tail estimate has only two or three observations in its upper 5%.",
+    "With 8 long prompts among 40, the 32 short turns had p95 3.42 s on baseline and 19.04 s on profiler. Each image ran this mix once, after its burst. At 0.140625 requests/s with a 256-token limit, 8 of 32 replies completed and 24 timed out.",
+    "At 1 request/s, every repeat on both images completed 34 of 48 arrivals. The 32-stream client cap missed four arrivals and ten sent requests timed out. Both workers stayed up through overload."
+  ],
+  "incident": "The profiler replay stepped from 0.140625 to 0.375 requests/s for 48 arrivals, then returned to 0.140625. The queue peaked at 13 waiting. The marked request ran during this high-load replay.",
+  "p2": [
+    [
+      "What the worker recorded",
+      [
+        "At 0.3125 requests/s, up to 4 requests waited. Mean server queue time across repeats was 6.17 s. In the first repeat, the scheduler recorded 46 requests deferred for sequence slots and 0 for cache. It ran at most two sequences.",
+        "In the traced burst, allocated KV blocks peaked at 0.79% and preemptions totaled 0. GPU forward time while the scheduler had waiters was 119.2 ms (median, shared batch)."
+      ]
+    ],
+    [
+      "What the trace captured",
+      [
+        "Manual Kineto capture ran from +140.68 to +141.85 s and recorded 3,037 kernel events across 2 forwards (batch widths 2, 2). There were 7 waiting at the first captured forward. Capture began 19.8 s after probe dispatch. Marlin kernels accounted for 55% of summed kernel time. From first scheduling to visible content, the marked probe took 1.43 s versus 0.24 s for the clean burst's probe (one pair)."
+      ]
+    ],
+    [
+      "Recovery and the one-setting replay",
+      [
+        "On the clean burst, recovery after the rate dropped took 71.1 s on baseline and 71.1 s with the profiler. With deep capture, recovery took 113.8 s. The final ten clean-burst arrivals had p95 0.243 s.",
+        "Changing only --max-num-seqs from 2 to 4 gave p95 0.350 and 0.346 s at the former failing rate. 96/96 completed. The same burst then peaked at 0 waiting, with a final-ten p95 of 0.245 s.",
+        "The highest subsequent rate passing both repeats was 0.5 requests/s."
+      ]
+    ],
+    [
+      "Scope",
+      [
+        "This test used loopback on one A100. Kubernetes still needs the same replay through ingress, pod resource limits, readiness and replica scaling. The original service configuration was restored."
+      ]
+    ]
+  ]
+}

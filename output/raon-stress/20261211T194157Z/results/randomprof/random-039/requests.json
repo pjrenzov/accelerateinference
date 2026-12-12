@@ -1,0 +1,38 @@
+[
+  {
+    "index": 0,
+    "id": "rp528f089b117d262ab2769c505e761ebb",
+    "sent": 1797022398.1852617,
+    "first": 1797022399.3982935,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 32690,
+      "total_tokens": 32698,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022399.5012388,
+    "text": "357 647 595 450 "
+  },
+  {
+    "index": 1,
+    "id": "rp7d0fd20a4a4ff259835e2e20cb2df889",
+    "sent": 1797022398.1856863,
+    "first": 1797022399.408085,
+    "status": "ok",
+    "usage": {
+      "prompt_tokens": 20320,
+      "total_tokens": 20328,
+      "completion_tokens": 8,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "http": 200,
+    "end": 1797022399.5075924,
+    "text": "357 647 595 450 "
+  }
+]

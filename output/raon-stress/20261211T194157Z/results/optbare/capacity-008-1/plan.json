@@ -1,0 +1,58 @@
+[
+  {
+    "index": 0,
+    "id": "rpfea0381e02ae6990dab9f2345ae59ea8",
+    "sha256": "c5d60d9d3b0462b1f6f093802a5a383d022e53750c9222dffcfc2f5cb6b101cd",
+    "target": 1072,
+    "max_tokens": 8
+  },
+  {
+    "index": 1,
+    "id": "rpfa01b1c4b2449cf3e9ac36c5c6cc102d",
+    "sha256": "9443cb5fabf8687099d9c7c494778aed384bc85431b0b23cb7315d9ae0d2424f",
+    "target": 1390,
+    "max_tokens": 8
+  },
+  {
+    "index": 2,
+    "id": "rp3ba52d149cef4aa836138d8a546e8ce1",
+    "sha256": "9fba8fb7e20a656ca16d2a56544e807d0c1ce8592d5be2d2b30462d25c309960",
+    "target": 1312,
+    "max_tokens": 8
+  },
+  {
+    "index": 3,
+    "id": "rp032cd2135e3a8749312cdc3379dddb83",
+    "sha256": "7cde809df82c9abc678997c1a3eab4e2213cf02ae091e496684787a7b5891991",
+    "target": 504,
+    "max_tokens": 8
+  },
+  {
+    "index": 4,
+    "id": "rpf68a1e57960fb844dbdd60265baa8e04",
+    "sha256": "794fa2b76ee560fcfb5e7c2a5f295a286243962a6aaefb97d91f4a62281b09a1",
+    "target": 1728,
+    "max_tokens": 8
+  },
+  {
+    "index": 5,
+    "id": "rp4c3b250ff25d439f5e0dd7f02adcac2d",
+    "sha256": "e87c16dc3085e4b17a54d10941333a9906a17448cbf806af9291f7aee355ad61",
+    "target": 1549,
+    "max_tokens": 8
+  },
+  {
+    "index": 6,
+    "id": "rpd1cb020c1f44616cd77c70ac43cfdf11",
+    "sha256": "70244309925b3ffe0514e4ac185e9606298a0e0e94c9284290745917d0c7ffb8",
+    "target": 1629,
+    "max_tokens": 8
+  },
+  {
+    "index": 7,
+    "id": "rp00ca9d87b274daaa9f4ac53577493f45",
+    "sha256": "e73558acf180f0c40a703bea8a6afc026447ff8720c22fc42c829d88494310d3",
+    "target": 1394,
+    "max_tokens": 8
+  }
+]
